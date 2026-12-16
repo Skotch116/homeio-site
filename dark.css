@@ -1,0 +1,223 @@
+/* Home.io site, the dark look: the house fills the page, glass floats over it, and amber is only for what's on. */
+:root {
+  color-scheme: dark;
+  --night: #0a0f1a; --deep: #0e1524; --ink: #f4f6fa; --soft: #d3d9e6; --dim: #aab3c5; --faint: #7d879b;
+  --lamp: #ffcf70; --amber: #f5a623; --green: #4ad27f;
+  --glass: rgba(20,27,42,.55); --line: rgba(255,255,255,.14); --hair: rgba(255,255,255,.09);
+  --w: min(66rem, calc(100% - 3rem));
+  --ease: cubic-bezier(.2,.7,.2,1);
+  --display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Helvetica, Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { margin: 0; background: var(--night); color: var(--ink); overflow-x: hidden;
+  font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Helvetica, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+p a, li a, dd a { color: var(--lamp); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+h1, h2, h3 { font-family: var(--display); text-wrap: balance; }
+h2 { font-size: clamp(2rem, 4.2vw, 3.6rem); font-weight: 700; line-height: 1.05; letter-spacing: -.04em; margin: 0 0 .7rem; }
+h3 { font-size: 1.15rem; font-weight: 650; letter-spacing: -.015em; margin: 0 0 .3rem; }
+.wrap { width: var(--w); margin: 0 auto; }
+.sub { color: var(--soft); font-size: 1.12rem; margin: 0; max-width: 34rem; }
+section { margin-top: 7rem; }
+
+/* glass: it floats over the house, so it has something to blur */
+.glass { background: var(--glass); border: 1px solid var(--line); -webkit-backdrop-filter: blur(22px) saturate(1.5); backdrop-filter: blur(22px) saturate(1.5);
+  box-shadow: 0 1px 0 rgba(255,255,255,.12) inset, 0 18px 40px -20px rgba(0,0,0,.6); }
+
+/* the bar: one glass capsule, like the app's own controls */
+nav { position: fixed; z-index: 10; top: 14px; left: 50%; transform: translateX(-50%); width: min(66rem, calc(100% - 28px));
+  display: flex; align-items: center; gap: 1.2rem; padding: .5rem .55rem .5rem .9rem; border-radius: 999px; font-size: .95rem; }
+nav .brand { display: flex; align-items: center; gap: .55rem; font-weight: 700; letter-spacing: -.01em; text-decoration: none; margin-right: auto; }
+nav .brand img { width: 28px; height: 28px; border-radius: 7px; }
+nav a.link { color: var(--dim); text-decoration: none; transition: color .2s; }
+nav a.link:hover, nav a.link[aria-current] { color: var(--ink); }
+.button { display: inline-block; font-weight: 600; text-decoration: none; border-radius: 999px; padding: .8rem 1.5rem; color: var(--ink);
+  transition: transform .25s var(--ease), box-shadow .25s var(--ease); }
+.button:hover { transform: translateY(-1px); }
+/* amber means on: the lit thing on the page is the button to get the app */
+.button.lit { color: #2a1a00; background: linear-gradient(180deg, var(--lamp), var(--amber)); box-shadow: 0 0 34px -6px rgba(245,166,35,.75), 0 1px 0 rgba(255,255,255,.55) inset; }
+.button.lit:hover { box-shadow: 0 0 44px -4px rgba(245,166,35,.9), 0 1px 0 rgba(255,255,255,.55) inset; }
+nav .button { padding: .45rem 1rem; font-size: .9rem; }
+.more { color: var(--lamp); font-weight: 600; text-decoration: none; }
+.more::after { content: " →"; }
+.more:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+/* the top: the house fills the screen, the words sit on it */
+.hero { position: relative; min-height: 100svh; display: flex; align-items: center; overflow: hidden; isolation: isolate; }
+.hero video { position: absolute; z-index: -2; top: 0; right: 0; width: 72%; height: 100%; object-fit: cover; object-position: 42% 50%;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 42%); mask-image: linear-gradient(90deg, transparent, #000 42%); }
+.hero::after { content: ""; position: absolute; z-index: -1; inset: 0; pointer-events: none;
+  background: radial-gradient(60% 70% at 66% 48%, transparent 45%, rgba(10,15,26,.55) 100%),
+              linear-gradient(180deg, rgba(10,15,26,.55), transparent 22%, transparent 74%, var(--night)); }
+.words { width: var(--w); margin: 0 auto; padding: 6rem 0 5rem; }
+.words > * { max-width: 34rem; }
+.for { color: var(--dim); font-size: .95rem; margin: 0 0 1.1rem; }
+h1 { font-size: clamp(2.7rem, 5.4vw, 4.9rem); font-weight: 700; line-height: 1.02; letter-spacing: -.045em; margin: 0 0 1.3rem; }
+.lead { color: var(--soft); font-size: 1.22rem; line-height: 1.5; margin: 0 0 2rem; max-width: 29rem; }
+.cta { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; }
+/* Apple's own badges, as Apple drew them: 48 px tall with clear space around each */
+.badges { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+.badge { display: block; line-height: 0; border-radius: 9px; transition: transform .25s var(--ease); }
+.badge:hover { transform: translateY(-1px); }
+.badge img { display: block; height: 48px; width: auto; }
+.buy .badges, .end .badges { justify-content: center; }
+.watch { margin: 1.3rem 0 0; }
+.price-note { color: var(--faint); font-size: .92rem; margin: 1.1rem 0 0; }
+/* what the house is telling you right now, in the app's own chips */
+.now { position: absolute; right: max(1.5rem, calc((100% - 66rem) / 2)); bottom: 4.2rem; display: flex; gap: .5rem; flex-wrap: wrap; justify-content: flex-end; max-width: 30rem; }
+.now span { display: inline-flex; align-items: center; gap: .5rem; padding: .5rem .9rem; border-radius: 999px; font-size: .9rem; font-weight: 600; white-space: nowrap; }
+.now i { width: .55rem; height: .55rem; border-radius: 50%; background: var(--faint); }
+.now .on i { background: var(--lamp); box-shadow: 0 0 10px 2px rgba(255,207,112,.8); }
+.now .ok i { background: var(--green); }
+
+/* works with: a quiet line, not a row of pills */
+.with { width: var(--w); margin: 0 auto; padding: 2.2rem 0 0; color: var(--faint); font-size: .98rem; display: flex; flex-wrap: wrap; gap: .5rem 1.6rem; }
+.with b { color: var(--ink); font-weight: 600; flex-basis: 100%; }
+.with span { white-space: nowrap; }
+
+/* a moment: one film edge to edge, one line on it */
+.moment { position: relative; overflow: hidden; }
+.moment video { display: block; width: 100%; height: min(88svh, 52.25vw); min-height: 27rem; object-fit: cover; }
+.moment::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(180deg, var(--night), transparent 22%, transparent 52%, rgba(10,15,26,.94)),
+              radial-gradient(75% 85% at 0% 100%, rgba(10,15,26,.95), rgba(10,15,26,.6) 45%, transparent 72%); }
+.moment .line { position: absolute; z-index: 1; left: max(1.5rem, calc((100% - 66rem) / 2)); right: 1.5rem; bottom: 3.4rem; }
+.moment h2 { max-width: 15ch; }
+.moment .more { display: inline-block; margin-top: .9rem; }
+
+/* two films side by side */
+.two { display: grid; gap: 2.2rem 1.6rem; grid-template-columns: repeat(2, 1fr); }
+.two figure, .screens figure { margin: 0; }
+.film { display: block; width: 100%; height: auto; border-radius: 22px; background: var(--deep); border: 1px solid var(--hair);
+  box-shadow: 0 40px 80px -40px rgba(0,0,0,.9); }
+.two .film { aspect-ratio: 16 / 10; object-fit: cover; }
+figcaption { margin-top: 1.1rem; color: var(--dim); max-width: 28rem; }
+figcaption h3 { color: var(--ink); }
+.head { max-width: 40rem; margin-bottom: 2.6rem; }
+
+/* words beside a picture */
+.split { display: grid; gap: 3rem; align-items: center; grid-template-columns: 1.1fr .9fr; }
+.split .shot { justify-self: center; width: min(19rem, 76vw); border-radius: 34px; }
+.ways { list-style: none; padding: 0; margin: 2rem 0 0; }
+.ways li { padding: 1rem 0; border-top: 1px solid var(--hair); color: var(--dim); }
+.ways li:last-child { border-bottom: 1px solid var(--hair); }
+.ways b { display: block; color: var(--ink); font-weight: 650; font-family: var(--display); letter-spacing: -.01em; margin-bottom: .1rem; }
+.pro { display: inline-block; font: 700 .64rem/1 var(--display); letter-spacing: .08em; text-transform: uppercase; color: var(--dim);
+  border: 1px solid var(--line); border-radius: 999px; padding: .2rem .45rem; margin-left: .45rem; vertical-align: 2px; }
+
+/* the iPad and the iPhone: just the screens, with round corners */
+.screens { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; gap: 2.5rem 3.5rem; }
+.screens .tablet { width: min(27rem, 100%); }
+.screens .phone { width: min(15.5rem, 70vw); }
+.screens .phone .film { border-radius: 34px; }
+.screens figcaption { margin-left: auto; margin-right: auto; text-align: center; max-width: 21rem; }
+
+/* everything else: plain words in columns, no boxes */
+.rest { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 2.4rem; margin: 0; }
+.rest div { padding: 1.3rem 0; border-top: 1px solid var(--hair); }
+.rest dt { font-family: var(--display); font-weight: 650; letter-spacing: -.01em; margin-bottom: .2rem; }
+.rest dd { margin: 0; color: var(--dim); font-size: .97rem; }
+.fine { color: var(--faint); font-size: .95rem; margin: 1.6rem 0 0; }
+
+/* price */
+.plans { display: grid; gap: 1.4rem; grid-template-columns: 20rem 1fr; align-items: start; }
+.buy { border-radius: 28px; padding: 2.2rem 1.8rem; text-align: center; }
+.buy .amount { font: 800 4rem/1 var(--display); letter-spacing: -.05em; margin: .2rem 0 .3rem; }
+.buy .once { color: var(--dim); margin: 0 0 1.6rem; }
+.buy .button { display: block; }
+.buy small { display: block; color: var(--faint); margin-top: 1rem; font-size: .88rem; }
+table { width: 100%; border-collapse: collapse; font-size: .96rem; }
+th, td { text-align: left; padding: .75rem .6rem .75rem 0; border-bottom: 1px solid var(--hair); vertical-align: top; }
+th { color: var(--faint); font-weight: 600; font-size: .85rem; letter-spacing: .04em; text-transform: uppercase; }
+td { color: var(--dim); } td:first-child { color: var(--ink); }
+td.yes { color: var(--green); white-space: nowrap; } td.lit { color: var(--lamp); }
+tr:last-child td { border-bottom: 0; }
+
+/* two glass panels */
+.panels { display: grid; gap: 1.2rem; grid-template-columns: repeat(2, 1fr); }
+.panel { border-radius: 28px; padding: 1.9rem; }
+.panel p { color: var(--dim); margin: .3rem 0 1.3rem; }
+.panel .button { padding: .6rem 1.15rem; font-size: .95rem; background: rgba(255,255,255,.08); border: 1px solid var(--line); }
+
+/* last call: the lit house once more */
+.end { position: relative; overflow: hidden; isolation: isolate; text-align: center; padding: 9rem 1.5rem 8rem; }
+.end > img { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .85; }
+.end::after { content: ""; position: absolute; z-index: -1; inset: 0; background: radial-gradient(60% 60% at 50% 50%, rgba(10,15,26,.35), var(--night) 100%), linear-gradient(180deg, var(--night), transparent 30%, transparent 70%, var(--night)); }
+.end h2 { margin: 0 auto .8rem; max-width: 16ch; }
+.end p { color: var(--soft); margin: 0 auto 2rem; max-width: 30rem; font-size: 1.1rem; }
+
+footer { width: var(--w); margin: 0 auto; padding: 2rem 0 3rem; border-top: 1px solid var(--hair); color: var(--faint); font-size: .92rem; }
+footer { display: flex; flex-wrap: wrap; gap: .5rem 1.3rem; }
+footer a { color: var(--dim); text-decoration: none; white-space: nowrap; }
+footer a:hover { color: var(--ink); }
+footer p { margin: .5rem 0 0; flex-basis: 100%; }
+
+/* the smaller pages (help, Apple TV, build with AI) */
+.page { width: min(46rem, calc(100% - 3rem)); margin: 0 auto; padding: 8.5rem 0 5rem; }
+.page.wide { width: var(--w); }
+.page h1 { font-size: clamp(2.4rem, 5vw, 3.8rem); margin-bottom: .8rem; }
+.page .lead { max-width: 36rem; margin-bottom: 2.5rem; }
+.page h2 { font-size: 1.6rem; letter-spacing: -.025em; margin: 3rem 0 .8rem; }
+.page p, .page li { color: var(--dim); } .page strong { color: var(--ink); }
+.page ol, .page ul { padding-left: 1.2rem; } .page li { margin: .5rem 0; }
+/* the older pages: a line under the title, an "in short" panel, version notes */
+.page .tag { color: var(--faint); margin: 0 0 2rem; }
+.page .card { background: rgba(255,255,255,.05); border: 1px solid var(--line); border-radius: 22px; padding: 1.2rem 1.4rem; margin: 0 0 1rem; }
+.page .card p { color: var(--soft); }
+.page .new { color: var(--faint); font-size: .9rem; }
+.page img { max-width: 100%; height: auto; border-radius: 18px; }
+details { border-top: 1px solid var(--hair); padding: 1.05rem 0; }
+details:last-of-type { border-bottom: 1px solid var(--hair); }
+summary { cursor: pointer; font-family: var(--display); font-weight: 650; letter-spacing: -.01em; list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; color: var(--faint); font-weight: 400; font-size: 1.3rem; line-height: 1; }
+details[open] summary::after { content: "–"; }
+details p, details ol { margin: .7rem 0 0; }
+pre { background: rgba(255,255,255,.04); border: 1px solid var(--hair); border-radius: 18px; padding: 1.1rem 1.25rem; white-space: pre-wrap;
+  font: 14px/1.6 ui-monospace, Menlo, monospace; color: var(--dim); }
+button { font: inherit; font-weight: 600; cursor: pointer; color: var(--ink); background: rgba(255,255,255,.08); border: 1px solid var(--line); border-radius: 999px; padding: .55rem 1.1rem; }
+.tvfilm { border-radius: 18px; }
+.remote-guide { display: grid; grid-template-columns: 9rem 1fr; gap: 3rem; align-items: center; margin: 3.5rem 0 0; }
+.remote { justify-self: center; width: 6.4rem; height: auto; filter: drop-shadow(0 30px 30px rgba(0,0,0,.6)); }
+.moves { list-style: none; padding: 0 !important; margin: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 2.4rem; }
+.moves li { margin: 0; padding: 1.1rem 0; border-top: 1px solid var(--hair); }
+.moves h3 { color: var(--ink); }
+.moves p { margin: 0; font-size: .97rem; }
+
+/* things rise in once (only with JavaScript, never for people who turned motion off) */
+@media (prefers-reduced-motion: no-preference) {
+  .words > * { animation: rise .9s var(--ease) both; }
+  .words > :nth-child(2) { animation-delay: .08s; } .words > :nth-child(3) { animation-delay: .16s; }
+  .words > :nth-child(4) { animation-delay: .24s; } .words > :nth-child(5) { animation-delay: .32s; }
+  .now { animation: rise 1s var(--ease) .5s both; }
+  @keyframes rise { from { opacity: 0; transform: translateY(18px); } }
+  .js .reveal { opacity: 0; transform: translateY(22px); transition: opacity .9s var(--ease), transform .9s var(--ease); }
+  .js .reveal.in { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+@media (max-width: 52rem) {
+  .split, .plans { grid-template-columns: 1fr; }
+  .rest { grid-template-columns: repeat(2, 1fr); }
+  .remote-guide { grid-template-columns: 1fr; gap: 2rem; }
+}
+/* phones: the house on top, the words under it */
+@media (max-width: 46rem) {
+  section { margin-top: 5rem; }
+  nav a.link { display: none; }
+  .hero { display: block; min-height: 0; }
+  .hero video { position: relative; display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-position: 50% 50%;
+    -webkit-mask-image: linear-gradient(180deg, #000 62%, transparent); mask-image: linear-gradient(180deg, #000 62%, transparent); }
+  .hero::after { background: linear-gradient(180deg, rgba(10,15,26,.6), transparent 16%); }
+  .words { padding: 0 0 1.5rem; margin-top: -3.2rem; }
+  h1 { font-size: clamp(2.5rem, 11.5vw, 3.4rem); }
+  .lead { font-size: 1.1rem; }
+  .badges { gap: 10px; } .badge img { height: 44px; }
+  .now { position: static; justify-content: flex-start; width: var(--w); margin: 0 auto .5rem; }
+  .moment video { height: 74svh; min-height: 0; }
+  .moment .line { bottom: 2.2rem; }
+  .two, .panels, .rest, .moves { grid-template-columns: 1fr; }
+  .end { padding: 6rem 1.5rem 5rem; }
+  .page { padding-top: 6.5rem; }
+}

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build your Home.io house with AI</title>
+<meta name="description" content="Turn floor plans, sketches or a description into a house file for Home.io with an AI assistant.">
+<meta name="theme-color" content="#0a0f1a">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="dark.css">
+</head>
+<body>
+<nav class="glass">
+  <a class="brand" href="./"><img src="img/icon.png" alt=""> Home.io</a>
+  <a class="link" href="./#features">Features</a><a class="link" href="apple-tv.html">Apple TV</a><a class="link" href="./#pro">Pro</a><a class="link" href="./#community">Community</a><a class="link" href="help.html">Help</a>
+  <a class="button lit" href="https://apps.apple.com/app/id6823824273">Get the App</a>
+</nav>
+<main class="page">
+  <h1>Build your house with AI</h1>
+  <p class="lead">Two ways to have an AI assistant make the 3D model of your house, for people who like to tinker.</p>
+  <h2>With Claude Code</h2>
+  <p>The free <a href="https://github.com/Skotch116/home-io-house-builder">Home.io house builder</a> turns floor plans, sketches, photos or a description into a house file you open in Home.io. No Blender needed.</p>
+  <h2>With any AI assistant and Blender</h2>
+  <ol>
+    <li>Copy the prompt below and paste it into Claude (or another AI assistant), with a photo of your floor plan if you have one.</li>
+    <li>Answer its questions. It writes a script that builds your house.</li>
+    <li>On a Mac or PC, install <a href="https://www.blender.org">Blender</a> (free). Open it, choose the Scripting tab, click New, paste the script and click Run Script. <em>MyHouse.usdz</em> appears on your Desktop.</li>
+    <li>Put the file in iCloud Drive (or AirDrop it), then in Home.io open Floor Plans and choose Import 3D Model.</li>
+  </ol>
+  <p><button onclick="navigator.clipboard.writeText(document.getElementById('prompt').innerText).then(()=>this.textContent='Copied')">Copy the prompt</button></p>
+<pre id="prompt">I&#x27;d like a 3D model of my house for the Home.io app, which shows my smart home on a 3D model of the house. Please write one Python script for Blender (version 4 or newer) that builds the house and saves it as a USDZ file.
+
+What the model needs:
+• Real size, in meters. The ground floor&#x27;s floor surface at height 0, each floor above about 3 m higher (measured to its floor surface), and a basement&#x27;s floor about 2.7 m below.
+• On each floor: a floor slab under every room, outside walls about 0.15 m thick and inside walls about 0.1 m, about 2.6 m high, with door openings (about 0.9 × 2.1 m) cut through the walls, stairs where they are, and windows as openings with a thin pane of glass.
+• No ceilings, so each floor can be seen from above. The floor of the storey above sits on the walls below.
+• A roof over the top floor in my house&#x27;s shape, with eaves about 0.3 m past the walls.
+• Porches, decks and a garage if I have them. No furniture, lights, cameras, trees, ground or lawn: Home.io adds its own.
+• Simple materials named for what they are: &quot;Outside walls&quot;, &quot;Roof&quot;, &quot;Floors&quot;, &quot;Inside walls&quot;, &quot;Trim&quot;, &quot;Glass&quot;.
+• At the end, select everything and export it with bpy.ops.wm.usd_export to a file called MyHouse.usdz on my Desktop.
+
+Before you write the script, ask me for what you need: how many floors, each room&#x27;s name, size and place, where the doors, windows and stairs are, the roof&#x27;s shape, and which side the front door is on. I can give you a photo or sketch of my floor plan, a listing&#x27;s floor plan, or measurements.</pre>
+  <p>Would you rather not do it yourself? <strong>Have Your House Built</strong> in the app sends us your plans and photos, and a detailed model comes back in 1 to 3 days ($10 a house, with Pro).</p>
+</main>
+<footer>
+  <a href="help.html">Help</a><a href="apple-tv.html">Apple TV guide</a><a href="scan.html">Scanning guide</a><a href="build.html">Build with AI</a><a href="https://www.reddit.com/r/home_io/">r/home_io</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="mailto:jibjabsmash@gmail.com">Contact</a>
+  <p>&copy; 2026 Steven Koch. Apple, iPhone, iPad, Mac, Apple TV and Apple Watch are trademarks of Apple Inc. App Store and Mac App Store are service marks of Apple Inc.</p>
+</footer>
+<script src="dark.js"></script>
+</body>
+</html>
