@@ -133,24 +133,21 @@ section.block { margin: 6rem 0 0; }
 .pro { display: inline-block; font-size: .66rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: #2a1a00;
        background: var(--amber); border-radius: 999px; padding: .12rem .5rem; margin-left: .4rem; vertical-align: 2px; }
 
-/* film switcher, like the app's 3D / Plan / Tiles chip */
-.seg { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); width: min(26rem, 100%); margin: 0 auto 2rem; padding: 4px;
-  border-radius: 999px; background: rgba(23,32,47,.07); border: 1px solid var(--line); --i: 0; }
-.seg::before { content: ""; position: absolute; top: 4px; bottom: 4px; left: 4px; width: calc((100% - 8px) / 3); border-radius: 999px;
-  background: #fff; box-shadow: 0 4px 12px -6px rgba(23,32,47,.5); transform: translateX(calc(var(--i) * 100%)); transition: transform .45s var(--ease); }
-.seg button { position: relative; background: none; border: 0; box-shadow: none; padding: .55rem .4rem; color: var(--dim); font-size: .92rem; }
-.seg button:hover { transform: none; }
-.seg button[aria-selected="true"] { color: var(--ink); }
-.screens { display: grid; place-items: center; }
-.screens .pane { grid-area: 1 / 1; text-align: center; opacity: 0; visibility: hidden; transform: scale(.97); transition: opacity .5s var(--ease), transform .5s var(--ease), visibility .5s; }
-.screens .pane.on { opacity: 1; visibility: visible; transform: none; }
-.screens .pane p { color: var(--dim); margin-top: 1.2rem; }
+/* the iPad and iPhone films side by side */
+.duo { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-end; gap: 2.5rem 3.5rem; }
+.duo figure { margin: 0; text-align: center; max-width: 28rem; }
+.duo figcaption { color: var(--dim); margin: 1.2rem auto 0; max-width: 22rem; font-size: .98rem; }
+.duo figcaption strong { display: block; color: var(--ink); font-size: 1.05rem; margin-bottom: .15rem; }
 .device { display: inline-block; background: #0e1320; padding: 10px; border-radius: 46px; box-shadow: 0 40px 80px -40px rgba(15,21,34,.7), 0 0 0 1px rgba(255,255,255,.08) inset; }
 .device video, .device img { display: block; border-radius: 37px; background: #0f1522; width: 100%; height: auto; }
-.device.phone { width: min(17rem, 72vw); }
-.device.tablet { width: min(26rem, 88vw); padding: 14px; border-radius: 34px; }
+.device.phone { width: min(17rem, 72vw); position: relative; padding: 8px; border-radius: 48px; background: #11161f;
+  box-shadow: 0 40px 80px -40px rgba(15,21,34,.7), 0 0 0 1.5px #3a4150 inset, 0 0 0 1px rgba(0,0,0,.4); }
+.device.phone video, .device.phone img { border-radius: 40px; }
+/* the Dynamic Island, on still screenshots only (the films have their own) */
+.device.phone.island::after { content: ""; position: absolute; top: calc(8px + 2.3%); left: 50%; width: 30%; height: 3.9%; transform: translateX(-50%);
+  border-radius: 999px; background: #000; }
+.device.tablet { width: min(27rem, 88vw); padding: 14px; border-radius: 34px; }
 .device.tablet video, .device.tablet img { border-radius: 22px; }
-.screens .win { width: min(54rem, 92vw); }
 
 /* features beside a device */
 .feature { display: grid; gap: 2.5rem; align-items: center; grid-template-columns: 1fr; margin: 6rem 0 0; }
