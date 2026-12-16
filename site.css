@@ -149,6 +149,31 @@ section.block { margin: 6rem 0 0; }
 .device.tablet { width: min(27rem, 88vw); padding: 14px; border-radius: 34px; }
 .device.tablet video, .device.tablet img { border-radius: 22px; }
 
+/* Apple TV: the film on a TV, and what each button on the Siri Remote does */
+.tv { max-width: 56rem; margin: 0 auto; padding: 10px 10px 14px; border-radius: 18px; background: linear-gradient(180deg, #1a1f29, #0b0e14);
+  box-shadow: 0 50px 90px -45px rgba(15,21,34,.75), 0 0 0 1px rgba(255,255,255,.06) inset; position: relative; }
+.tv::after { content: ""; position: absolute; left: 50%; bottom: -22px; width: 22%; height: 22px; transform: translateX(-50%);
+  background: linear-gradient(180deg, #c9ced8, #9aa1ae); clip-path: polygon(18% 0, 82% 0, 100% 100%, 0 100%); border-radius: 0 0 6px 6px; }
+.tv video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 8px; background: #0f1522; }
+.remote-guide { display: grid; grid-template-columns: 1fr; gap: 2rem; align-items: center; margin: 3.5rem auto 0; max-width: 60rem; }
+@media (min-width: 52rem) { .remote-guide { grid-template-columns: 9rem 1fr; gap: 3rem; } }
+.remote { justify-self: center; width: 7rem; padding: 1rem .9rem 1.4rem; border-radius: 2.2rem; display: grid; gap: .9rem; justify-items: center;
+  background: linear-gradient(160deg, #f4f5f7, #c8ccd3); box-shadow: 0 30px 50px -28px rgba(15,21,34,.6), 0 1px 0 #fff inset, 0 0 0 1px rgba(23,32,47,.12); }
+.remote .pad { width: 5.2rem; height: 5.2rem; border-radius: 50%; background: radial-gradient(circle at 50% 40%, #3a3f49, #1b1e24);
+  display: grid; place-items: center; box-shadow: 0 0 0 3px #dfe2e7, 0 0 0 4px rgba(0,0,0,.15); }
+.remote .pad i { width: 2rem; height: 2rem; border-radius: 50%; background: #2a2e36; box-shadow: 0 0 0 1px rgba(255,255,255,.08) inset; }
+.remote .btns { display: grid; grid-template-columns: 1fr 1fr; gap: .55rem; }
+.remote .btns b { width: 2.3rem; height: 2.3rem; border-radius: 50%; background: #23272f; color: #e8ebf0; display: grid; place-items: center; font-size: .72rem; font-weight: 600; }
+.remote .vol { width: 2.3rem; height: 4.2rem; border-radius: 999px; background: #23272f; }
+.moves { list-style: none; padding: 0; margin: 0; display: grid; gap: .9rem; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+.moves li { display: flex; gap: .9rem; align-items: flex-start; margin: 0; padding: 1rem 1.1rem; border-radius: 20px; background: var(--glass); border: 1px solid var(--line);
+  box-shadow: 0 1px 0 rgba(255,255,255,.8) inset, 0 14px 30px -24px rgba(23,32,47,.3); }
+.moves h3 { margin: .1rem 0 .15rem; }
+.moves p { margin: 0; color: var(--dim); font-size: .95rem; }
+.key { flex: none; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; color: #fff;
+  background: radial-gradient(circle at 50% 35%, #3a3f49, #15181d); box-shadow: 0 6px 14px -6px rgba(15,21,34,.7); }
+.key svg { width: 20px; height: 20px; }
+
 /* features beside a device */
 .feature { display: grid; gap: 2.5rem; align-items: center; grid-template-columns: 1fr; margin: 6rem 0 0; }
 .feature h2 { font-size: clamp(1.7rem, 3.6vw, 2.3rem); margin: 0 0 .8rem; }
@@ -225,6 +250,7 @@ details p, details ol { color: var(--dim); margin-left: 1.2rem; }
   .stats { grid-template-columns: repeat(2, 1fr); row-gap: 1.6rem; }
   table.plans { font-size: .86rem; } table.plans th, table.plans td { padding: .5rem .3rem; }
   section.block, .feature, .cinema, .finale { margin-top: 4.5rem; }
+  .remote { display: none; } .remote-guide { margin-top: 2.5rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
