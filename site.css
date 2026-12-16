@@ -96,7 +96,7 @@ section.block { margin: 6rem 0 0; }
 .cta { display: flex; flex-wrap: wrap; gap: .8rem; margin: 1.6rem 0 .5rem; align-items: center; justify-content: center; }
 .small { color: var(--faint); font-size: .9rem; }
 
-/* the Mac window with the film, and live labels floating around it */
+/* the Mac window with the film */
 .stage { position: relative; max-width: 60rem; margin: 3rem auto 0; }
 .stage::before { content: ""; position: absolute; inset: 12% 8% -8%; z-index: -1; filter: blur(50px);
   background: radial-gradient(closest-side, rgba(245,166,35,.45), transparent); }
@@ -106,14 +106,6 @@ section.block { margin: 6rem 0 0; }
 .win .bar i { width: 11px; height: 11px; border-radius: 50%; background: #ff5f57; }
 .win .bar i:nth-child(2) { background: #febc2e; } .win .bar i:nth-child(3) { background: #28c840; }
 .win video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: #0f1522; }
-.chip { position: absolute; display: flex; align-items: center; gap: .5rem; padding: .5rem .85rem; border-radius: 999px; font-size: .86rem; font-weight: 600;
-  background: rgba(255,255,255,.86); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border: 1px solid var(--line);
-  box-shadow: 0 16px 30px -18px rgba(15,21,34,.55); white-space: nowrap; animation: float 7s ease-in-out infinite; }
-.chip b { width: 9px; height: 9px; border-radius: 50%; background: var(--amber); box-shadow: 0 0 10px var(--amber); }
-.chip b.g { background: #2fbf71; box-shadow: 0 0 10px #2fbf71; } .chip b.b { background: #4c8dff; box-shadow: 0 0 10px #4c8dff; }
-.chip span { color: var(--faint); font-weight: 500; }
-.chip.c1 { left: -3%; top: 22%; } .chip.c2 { right: -4%; top: 12%; animation-delay: -2.3s; } .chip.c3 { right: 6%; bottom: -4%; animation-delay: -4.6s; }
-@keyframes float { 50% { transform: translateY(-9px); } }
 
 /* stats */
 .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin: 4.5rem 0 0; text-align: center; }
@@ -234,14 +226,12 @@ details p, details ol { color: var(--dim); margin-left: 1.2rem; }
   nav.top .links a:not(.get) { display: none; }
   .intro { padding-top: 2rem; }
   .stats { grid-template-columns: repeat(2, 1fr); row-gap: 1.6rem; }
-  .chip { font-size: .76rem; padding: .38rem .65rem; } .chip span { display: none; }
-  .chip.c1 { left: -2%; top: auto; bottom: -7%; } .chip.c2 { right: -2%; top: -6%; } .chip.c3 { display: none; }
   table.plans { font-size: .86rem; } table.plans th, table.plans td { padding: .5rem .3rem; }
   section.block, .feature, .cinema, .finale { margin-top: 4.5rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  body::before, .chip, .marquee .track { animation: none; }
+  body::before, .marquee .track { animation: none; }
   .marquee .track { width: auto; } .marquee .brands { flex-wrap: wrap; justify-content: center; } .marquee .brands[aria-hidden] { display: none; }
   .marquee { -webkit-mask-image: none; mask-image: none; }
   .js .reveal { opacity: 1; transform: none; transition: none; }
