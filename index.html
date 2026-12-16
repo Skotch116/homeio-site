@@ -86,7 +86,30 @@
     <div class="tv reveal"><video class="auto" src="video/tv.mp4" poster="video/tv.jpg" muted loop playsinline preload="none" width="1280" height="720"
       aria-label="Home.io on Apple TV: moving from room to room, flying into the family room, turning on the fireplace and a lamp, switching floors and opening the cameras"></video></div>
     <div class="remote-guide">
-      <div class="remote reveal" aria-hidden="true"><div class="pad"><i></i></div><div class="btns"><b>&lsaquo;</b><b>&#9645;</b><b>&#9654;&#10074;&#10074;</b><b><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M17 9l4 6 M21 9l-4 6"/></svg></b></div><div class="vol"></div></div>
+      <svg class="remote reveal" aria-hidden="true" viewBox="0 0 120 470" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="al" x1="0" x2="1"><stop offset="0" stop-color="#b9bec6"/><stop offset=".12" stop-color="#e6e8ec"/><stop offset=".5" stop-color="#f3f4f6"/><stop offset=".88" stop-color="#dcdfe4"/><stop offset="1" stop-color="#aeb3bb"/></linearGradient>
+          <radialGradient id="pad" cx=".5" cy=".38" r=".7"><stop offset="0" stop-color="#3a3d44"/><stop offset="1" stop-color="#16181c"/></radialGradient>
+          <linearGradient id="btn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e3138"/><stop offset="1" stop-color="#17191d"/></linearGradient>
+        </defs>
+        <rect x="3" y="3" width="114" height="464" rx="30" fill="url(#al)" stroke="#a3a8b0" stroke-width="1"/>
+        <rect x="6" y="5" width="108" height="460" rx="28" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="1"/>
+        <circle cx="100" cy="20" r="5.5" fill="url(#btn)"/>
+        <circle cx="60" cy="88" r="49" fill="url(#pad)"/>
+        <circle cx="60" cy="88" r="49" fill="none" stroke="#000" stroke-opacity=".35"/>
+        <circle cx="60" cy="88" r="31" fill="#202227" stroke="#3b3e45" stroke-width="1"/>
+        <g fill="#6b6f78"><circle cx="60" cy="48" r="1.6"/><circle cx="60" cy="128" r="1.6"/><circle cx="20" cy="88" r="1.6"/><circle cx="100" cy="88" r="1.6"/></g>
+        <g fill="url(#btn)"><circle cx="37" cy="178" r="16"/><circle cx="83" cy="178" r="16"/><circle cx="37" cy="220" r="16"/><circle cx="37" cy="262" r="16"/><rect x="67" y="204" width="32" height="74" rx="16"/></g>
+        <g fill="none" stroke="#f2f4f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M40 172l-6 6 6 6"/>
+          <rect x="76" y="173" width="14" height="9" rx="1.5"/><path d="M80 185h6"/>
+          <path d="M45 215v10 M49 215v10"/>
+          <path d="M83 214v10 M78 219h10 M78 263h10"/>
+        </g>
+        <path d="M28 215l7 5-7 5z" fill="#f2f4f7"/>
+        <g fill="#f2f4f7"><path d="M29 259h3l4-3.5v13l-4-3.5h-3z"/></g>
+        <path d="M40 258l6 8 M46 258l-6 8" stroke="#f2f4f7" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
       <ol class="moves">
         <li class="reveal"><span class="key" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16 M8 8l-4 4 4 4 M16 8l4 4-4 4"/></svg></span><div><h3>Swipe</h3><p>Move from room to room on the house. Inside a room, move from accessory to accessory.</p></div></li>
         <li class="reveal" style="--d:1"><span class="key" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg></span><div><h3>Click</h3><p>Fly into the room you're on. On an accessory, turn it on or off.</p></div></li>
