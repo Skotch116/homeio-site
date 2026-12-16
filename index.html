@@ -3,67 +3,170 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Home.io: Support</title>
-<meta name="description" content="Home.io support: your Apple Home and Home Assistant accessories on a 3D model of your house.">
-<style>
-  :root { color-scheme: light dark; --bg: #f6f8fb; --ink: #14202e; --dim: #4a5b6e; --accent: #0b5cad; --card: #ffffff; --line: #d5dde7; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #0b1420; --ink: #e8eef5; --dim: #9fb1c4; --accent: #6db4ff; --card: #122033; --line: #243750; }
-  }
-  body { margin: 0; background: var(--bg); color: var(--ink); font: 18px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
-  main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
-  h1 { font-size: 2rem; margin: 0 0 .25rem; line-height: 1.2; }
-  h2 { font-size: 1.3rem; margin: 2.2rem 0 .5rem; }
-  .tag { color: var(--dim); margin: 0 0 1.5rem; }
-  a { color: var(--accent); }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 1rem 1.25rem; }
-  ul { padding-left: 1.2rem; } li { margin: .3rem 0; }
-  pre { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 1rem 1.25rem; white-space: pre-wrap; font: 15px/1.5 ui-monospace, Menlo, monospace; }
-  button { font: inherit; font-size: .95rem; padding: .45rem .9rem; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--accent); cursor: pointer; }
-  footer { margin-top: 3rem; color: var(--dim); font-size: .95rem; }
-</style>
+<title>Home.io: your smart home on a 3D model of your house</title>
+<meta name="description" content="Home.io puts your Apple Home, Home Assistant, Hue and other smart home accessories on a live 3D model of your own house, for iPhone, iPad, Mac, Apple Watch and Apple TV.">
+<meta property="og:title" content="Home.io: Your Smart Home in Live 3D">
+<meta property="og:description" content="Every light, lock and sensor right where it is, on a 3D model of your own house.">
+<meta property="og:image" content="https://skotch116.github.io/homeio-site/img/hero.jpg">
+<meta name="theme-color" content="#0c111d">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-<main>
-  <h1>Home.io</h1>
-  <p class="tag">Your home in 3D, live &middot; for iPhone, iPad and Mac</p>
+<nav class="top">
+  <a class="brand" href="./"><img src="img/icon.png" alt=""> Home.io</a>
+  <div class="links"><a href="#features">Features</a><a href="#pro">Pro</a><a href="#help">Help</a></div>
+</nav>
+<main class="wide">
 
-  <div class="card">
-    <p style="margin:0">Home.io puts your Apple Home and Home Assistant accessories on a 3D model of your own house.
-    See which lights are on, which doors are open and how warm each room is at a glance, and tap anything to control it.</p>
+  <div class="hero"><img class="top" src="img/hero.jpg" width="1600" height="900" alt="A house in 3D at night with its lights, kitchen and sensors shown in the rooms where they are"></div>
+
+  <h1 style="margin-top:1.6rem">Your smart home, on a 3D model of your house.</h1>
+  <p class="lead">See at a glance which lights are on, which doors are open and how warm every room is, then <strong>tap the thing
+  itself</strong> to control it. Home.io works with <strong>Apple Home</strong>, <strong>Home Assistant</strong> and many brands
+  directly, all on one house, without duplicates.</p>
+  <div class="cta">
+    <a class="button lit" href="https://apps.apple.com/app/id6823824273">Get it on the App Store</a>
+    <span class="small">Free to download &middot; iPhone, iPad, Mac, Apple Watch and Apple TV &middot; Pro is a one-time $12.99</span>
   </div>
 
+  <h2 id="features">At a glance</h2>
+  <div class="grid">
+    <div class="card"><h3>Live 3D house</h3><p>Every light, lock, door, sensor, camera and thermostat where it really is. Lights glow in their rooms.</p></div>
+    <div class="card"><h3>3D, Plan and Tiles</h3><p>Turn the house, read a clean 2D plan, or use dashboards you arrange yourself. Or 3D and Tiles side by side.</p></div>
+    <div class="card"><h3>Your own house</h3><p>Start from your address, draw it, scan it with LiDAR, use a photo of your plans, or have it built for you.</p></div>
+    <div class="card"><h3>Works with what you have</h3><p>Apple Home and Home Assistant, plus Hue, Homey, Hubitat, Shelly, UniFi, Kasa, WiZ, WLED and Tasmota.</p></div>
+    <div class="card"><h3>Real weather and sky</h3><p>The sun where it really is, rain, snow on the roof, storms, lightning and severe weather alerts.</p></div>
+    <div class="card"><h3>From anywhere</h3><p>Leave an iPad, Mac or Apple TV at home as your hub and use your iPhone anywhere, through your own iCloud.</p></div>
+  </div>
 
-  <h2>What it does</h2>
-  <ul>
-    <li><strong>Your house in 3D or as a plan</strong>, with every light, lock, door, sensor, camera and appliance where it really is. Tap to control it.</li>
-    <li><strong>Tiles</strong>: dashboards you arrange yourself, with accessories, scenes, rooms, cameras, the weather, security, energy and timers.</li>
-    <li><strong>An idle screen</strong> for an iPad on the wall: the house or a dashboard, the time, weather, what's playing, and severe weather alerts. It can wake when someone walks up.</li>
-    <li><strong>Schedules</strong> at a time, at sunrise or sunset, or when a door opens, saved in Apple Home or Home Assistant. With Pro: only at night, only when someone's home, only if a door is closed, and back off again after a while.</li>
-    <li><strong>Energy, Device Health and History</strong>: electricity use and cost, low batteries and accessories that stopped answering, and temperature, humidity and battery charts.</li>
-    <li><strong>Real weather on the model</strong>: the sun where it really is, rain, snow that builds up on the roof, trees that bend in a storm, and lightning.</li>
-    <li><strong>Backups</strong> of your plans, settings and your Apple Home setup (rooms, names, scenes, automations), automatically every week to iCloud Drive.</li>
+  <section class="feature">
+    <div>
+      <h2>Your whole home, live in 3D</h2>
+      <ul>
+        <li><strong>Walls cut away</strong> so you can see into every room. Switch floors, turn the house, pan and zoom, and save your favorite views.</li>
+        <li><strong>Things you can tap</strong>: lamps, ceiling lights, garage doors and furniture linked to an accessory light up when they're on. Tap the thing itself for its controls, or show accessory icons always, only in the room you're in, or never.</li>
+        <li><strong>Plan</strong>: a clean blueprint of every floor, with the same live accessories.</li>
+        <li><strong>Tiles</strong>: dashboards with accessories, scenes, rooms, cameras, weather, security, energy and timers. <strong>3D + Tiles</strong> puts both on one screen.</li>
+        <li><strong>AR House on a Table</strong>: put your house on the kitchen table through your iPhone or iPad camera.</li>
+      </ul>
+    </div>
+    <div class="shot"><img src="img/first-floor.jpg" width="720" height="960" alt="The first floor of a house in 3D with room names and live accessory labels"></div>
+  </section>
+
+  <section class="feature flip">
+    <div>
+      <h2>Bring in your own house</h2>
+      <ul>
+        <li><strong>Start from My Address</strong>: Home.io finds your house's outline from aerial maps and gives you a first floor plan to adjust.</li>
+        <li><strong>Draw a Floor Plan</strong> room by room, with doors, windows, stairs, porches, decks, a gable or hip roof and a chimney.</li>
+        <li><strong>Scan with LiDAR</strong> on an iPhone or iPad Pro, room by room. See the <a href="scan.html">scanning guide</a>.</li>
+        <li><strong>From a Photo of a Floor Plan</strong>: photograph a paper plan or pick a PDF, and check the drawn plan it makes.</li>
+        <li><strong>Import</strong> a 3D model (USDZ or OBJ), or a house made with HA Dollhouse for Home Assistant.</li>
+        <li><strong>Have Your House Built</strong><span class="pro">Pro</span>: send floor plans and photos, and a detailed 3D model of your home comes back in 1 to 3 days ($10 a house; changes after delivery are free).</li>
+        <li><strong>Make it yours</strong><span class="pro">Pro</span>: paint any surface, add trees, shrubs and furniture, draw paths, patios and lawn in the yard, and make doors move with their sensors.</li>
+      </ul>
+    </div>
+    <div class="shot"><img src="img/plan.jpg" width="600" height="1035" alt="A 2D floor plan of a house with rooms and accessories"></div>
+  </section>
+
+  <h2>Works with what you already have</h2>
+  <p class="tag" style="margin-bottom:.4rem">Use them side by side. An accessory that shows up in two places appears once.</p>
+  <ul class="brands">
+    <li class="on">Apple Home</li><li class="on">Home Assistant</li><li>Matter (through Apple Home)</li><li>Philips Hue</li>
+    <li>Homey Pro</li><li>Hubitat</li><li>Shelly</li><li>UniFi Protect and Access</li><li>TP-Link Kasa</li><li>WiZ</li><li>WLED</li><li>Tasmota</li>
   </ul>
+  <div class="grid">
+    <div class="card"><h3>Lights and switches</h3><p>On, off, brightness, color and color temperature, with a whole-group switch for groups.</p></div>
+    <div class="card"><h3>Locks and garage doors</h3><p>See them open or closed on the house. Unlocking and opening can ask for a PIN.</p></div>
+    <div class="card"><h3>Cameras<span class="pro">Pro</span></h3><p>Live views float over each camera on the model; open one full size. Home Assistant cameras, including Ring and Nest, play live.</p></div>
+    <div class="card"><h3>Climate</h3><p>Thermostats, fans and every room's temperature, with a heat map of the whole house.</p></div>
+    <div class="card"><h3>Security</h3><p>Security systems in Apple Home, like abode, show armed or not on the house; arm with a tap, disarm with your PIN.</p></div>
+    <div class="card"><h3>Speakers and vacuums</h3><p>Now Playing and AirPlay speakers where they sit, and a robot vacuum's position and path on the floor plan.</p></div>
+  </div>
 
-  <h2>Free and Pro</h2>
-  <p>Home.io is free to download, with one floor plan of your own (drawn, from photos, scanned or imported) with one
-  floor, Tiles with one dashboard, schedules, and everything for controlling and watching your home. <strong>Home.io Pro</strong>
-  is a single purchase, no subscription, shared with your family: every floor and any number of plans, the model editor,
-  Replay, cameras on the model, smarter automations, more dashboards, History, and restoring Apple Home from a backup.</p>
+  <section class="feature">
+    <div>
+      <h2>Weather outside your walls</h2>
+      <ul>
+        <li><strong>A real sky</strong>, with the sun where it actually is for your address, from sunrise to night.</li>
+        <li><strong>Rain, snow that builds up on the roof, trees that bend in the wind</strong>, and lightning, which can follow real strikes from a Home Assistant lightning sensor.</li>
+        <li><strong>Severe weather alerts</strong> on the house and the idle screen. In the US they come from the National Weather Service.</li>
+      </ul>
+    </div>
+    <div class="shot"><img src="img/snow.jpg" width="720" height="960" alt="A house in 3D in falling snow, with a deer in the yard"></div>
+  </section>
 
-  <h2>Make a 3D model of your house with AI</h2>
-  <p>You can have Claude (or another AI assistant) make a model of your house for Home.io:</p>
-  <ol>
-    <li>Copy the prompt below and paste it into Claude, with a photo of your floor plan if you have one.</li>
-    <li>Answer its questions. It writes a script that builds your house.</li>
-    <li>On a Mac or PC, install <a href="https://www.blender.org">Blender</a> (free). Open it, choose the Scripting tab, click New, paste the script and click Run Script. <em>MyHouse.usdz</em> appears on your Desktop.</li>
-    <li>Put the file in iCloud Drive (or AirDrop it), then in Home.io open Floor Plans and tap Import 3D Model.</li>
-  </ol>
-  <p><button onclick="navigator.clipboard.writeText(document.getElementById('prompt').innerText).then(()=>this.textContent='Copied')">Copy the prompt</button></p>
-  <pre id="prompt">I&#x27;d like a 3D model of my house for the Home.io app, which shows my smart home on a 3D model of the house. Please write one Python script for Blender (version 4 or newer) that builds the house and saves it as a USDZ file.
+  <section class="feature flip">
+    <div>
+      <h2>Automations that make sense</h2>
+      <ul>
+        <li><strong>Schedules</strong> at a time, at sunrise or sunset, or when a door opens, saved in Apple Home or Home Assistant.</li>
+        <li><strong>Smarter conditions</strong><span class="pro">Pro</span>: only at night, only when someone's home, only if a door is closed, and off again after a while.</li>
+        <li><strong>Workflows</strong><span class="pro">Pro</span> run step by step on your home hub, even with your phone asleep: wait, do one thing or another, send a notification.</li>
+        <li><strong>Describe It</strong><span class="pro">Pro</span>: type what you want in a sentence and check the draft, on devices that can run it.</li>
+        <li>See what each automation does, drawn on the house from the sensor to the light.</li>
+      </ul>
+    </div>
+    <div class="shot"><img src="img/automations.jpg" width="600" height="1035" alt="A notification on the house: back door opens at night turns the kitchen lights on"></div>
+  </section>
+
+  <h2>Know your home</h2>
+  <div class="grid">
+    <div class="card"><h3>Energy</h3><p>Electricity use and cost, and an energy bill estimate from your own rates.</p></div>
+    <div class="card"><h3>History<span class="pro">Pro</span></h3><p>Temperature, humidity and battery charts. Replay the last day on the model.</p></div>
+    <div class="card"><h3>Device Health</h3><p>Low batteries, accessories that stopped answering, and a banner when a hub or bridge goes quiet.</p></div>
+    <div class="card"><h3>Backups</h3><p>Your plans, settings and Apple Home setup (rooms, names, scenes, automations), every week to iCloud Drive.</p></div>
+  </div>
+
+  <h2>On every screen in your home</h2>
+  <div class="grid">
+    <div class="card"><h3>A wall iPad</h3><p>Wall Mount Mode: an idle screen with the house or a dashboard, the time, weather and what's playing. It wakes when someone walks up.</p></div>
+    <div class="card"><h3>iPhone and iPad</h3><p>The whole app, with Siri, widgets, Control Center buttons and Live Activities<span class="pro">Pro</span>.</p></div>
+    <div class="card"><h3>Mac</h3><p>The same house in a big window, with menus and keyboard shortcuts. It can be your home hub too.</p></div>
+    <div class="card"><h3>Apple TV<span class="pro">Pro</span></h3><p>Your house on the TV: one click into a room, the remote to move around it.</p></div>
+    <div class="card"><h3>Apple Watch<span class="pro">Pro</span></h3><p>Your home on your wrist.</p></div>
+    <div class="card"><h3>Any browser at home<span class="pro">Pro</span></h3><p>Floor Plan on the Web: your hub serves the house in 3D to any browser on your network, and to a Home Assistant dashboard card.</p></div>
+  </div>
+  <p class="tag" style="margin-top:1rem">Home.io speaks English, German, French, Dutch, Spanish, Italian and Swedish. Your plans and settings sync through iCloud.</p>
+
+  <img class="hero" src="img/mac.jpg" width="1200" height="600" alt="Home.io on a Mac: a house in 3D next to the room list" style="width:100%;height:auto;display:block;margin-top:1rem">
+
+  <h2 id="pro">Free and Pro</h2>
+  <div class="card">
+    <table class="plans">
+      <tr><th></th><th>Free</th><th>Pro</th></tr>
+      <tr><td>Control and watch your home in 3D, Plan and Tiles</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+      <tr><td>Your own floor plan</td><td>One, with one floor</td><td class="amber">Every floor, any number of plans</td></tr>
+      <tr><td>Dashboards</td><td>One</td><td class="amber">More</td></tr>
+      <tr><td>Schedules</td><td class="yes">Yes</td><td class="amber">+ conditions, workflows, Describe It</td></tr>
+      <tr><td>Weather, sky and alerts</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+      <tr><td>Model editor, yard and your own 3D models</td><td></td><td class="amber">Yes</td></tr>
+      <tr><td>Cameras on the model, History and Replay</td><td></td><td class="amber">Yes</td></tr>
+      <tr><td>Widgets, Live Activities, Apple Watch and Apple TV</td><td></td><td class="amber">Yes</td></tr>
+      <tr><td>Floor Plan on the Web and the Home Assistant card</td><td></td><td class="amber">Yes</td></tr>
+      <tr><td>Have Your House Built</td><td></td><td class="amber">$10 a house</td></tr>
+    </table>
+    <p style="color:var(--dim);margin-top:.9rem"><strong>Home.io Pro is a one-time $12.99</strong>, with no subscription, and it's shared with your family through Family Sharing.</p>
+  </div>
+
+  <h2>Build your house with AI</h2>
+  <p>If you use <strong>Claude Code</strong>, the free <a href="https://github.com/Skotch116/home-io-house-builder">Home.io house builder</a>
+  turns floor plans, sketches, photos or a description into a house file you open in Home.io. No Blender needed.</p>
+  <details>
+    <summary>Or use any AI assistant with Blender</summary>
+    <ol>
+      <li>Copy the prompt below and paste it into Claude (or another AI assistant), with a photo of your floor plan if you have one.</li>
+      <li>Answer its questions. It writes a script that builds your house.</li>
+      <li>On a Mac or PC, install <a href="https://www.blender.org">Blender</a> (free). Open it, choose the Scripting tab, click New, paste the script and click Run Script. <em>MyHouse.usdz</em> appears on your Desktop.</li>
+      <li>Put the file in iCloud Drive (or AirDrop it), then in Home.io open Floor Plans and choose Import 3D Model.</li>
+    </ol>
+    <p><button onclick="navigator.clipboard.writeText(document.getElementById('prompt').innerText).then(()=>this.textContent='Copied')">Copy the prompt</button></p>
+      <pre id="prompt">I&#x27;d like a 3D model of my house for the Home.io app, which shows my smart home on a 3D model of the house. Please write one Python script for Blender (version 4 or newer) that builds the house and saves it as a USDZ file.
 
 What the model needs:
-• Real size, in metres. The ground floor&#x27;s floor surface at height 0, each floor above about 3 m higher (measured to its floor surface), and a basement&#x27;s floor about 2.7 m below.
+• Real size, in meters. The ground floor&#x27;s floor surface at height 0, each floor above about 3 m higher (measured to its floor surface), and a basement&#x27;s floor about 2.7 m below.
 • On each floor: a floor slab under every room, outside walls about 0.15 m thick and inside walls about 0.1 m, about 2.6 m high, with door openings (about 0.9 × 2.1 m) cut through the walls, stairs where they are, and windows as openings with a thin pane of glass.
 • No ceilings, so each floor can be seen from above. The floor of the storey above sits on the walls below.
 • A roof over the top floor in my house&#x27;s shape, with eaves about 0.3 m past the walls.
@@ -72,33 +175,27 @@ What the model needs:
 • At the end, select everything and export it with bpy.ops.wm.usd_export to a file called MyHouse.usdz on my Desktop.
 
 Before you write the script, ask me for what you need: how many floors, each room&#x27;s name, size and place, where the doors, windows and stairs are, the roof&#x27;s shape, and which side the front door is on. I can give you a photo or sketch of my floor plan, a listing&#x27;s floor plan, or measurements.</pre>
+  </details>
 
-  <h2>Support</h2>
-  <p>Questions, problems or ideas? Write to <a href="mailto:jibjabsmash@gmail.com">jibjabsmash@gmail.com</a> and
-  we'll get back to you.</p>
+  <h2 id="help">Help</h2>
+  <p>Questions, problems or ideas? Write to <a href="mailto:jibjabsmash@gmail.com">jibjabsmash@gmail.com</a> and we'll get back to you.</p>
+  <div>
+    <details><summary>How do I scan my house with LiDAR?</summary><p>See the <a href="scan.html">step-by-step scanning guide</a>.</p></details>
+    <details><summary>My accessories aren't in the right rooms.</summary><p>Rooms in Apple Home or Home Assistant are matched to your plan by name. Tap the orange note in the sidebar, or open an accessory and pick its room under Room on Plan.</p></details>
+    <details><summary>How do I connect Home Assistant?</summary><p>Tap your plan's name at the top of the sidebar, choose Connect Home Assistant, and paste a long-lived access token (Home Assistant &rarr; your profile &rarr; Security).</p></details>
+    <details><summary>How do I add Hue, Homey, Hubitat, Shelly or UniFi?</summary><p>Open Settings, find the system under Connections, and follow the steps there.</p></details>
+    <details><summary>Can I control my home away from home?</summary><p>Yes. Leave an iPad, Mac or Apple TV at home with Home.io and turn on Use This iPad (or Mac, or Apple TV) as the Home Hub. Your iPhone then works through your own iCloud, with no network setup.</p></details>
+    <details><summary>How do I make a dashboard?</summary><p>Choose Tiles and tap Make One for Me, or Start Empty and add your own tiles. Edit lets you add, remove, resize and drag tiles.</p></details>
+    <details><summary>How do I use an iPad on the wall?</summary><p>In Settings, turn on Wall Mount Mode and choose when the idle screen comes on and what it shows: the house, one of your saved views, or a dashboard.</p></details>
+    <details><summary>Why is the history empty for an Apple Home sensor?</summary><p>Apple Home keeps no history, so Home.io keeps the readings itself while it's open. An iPad left on as a home hub collects the most. Home Assistant sensors show Home Assistant's own history.</p></details>
+    <details><summary>Can lightning on the model follow real strikes?</summary><p>Yes, if Home Assistant has a lightning sensor: the free Blitzortung integration, or a weather station with a lightning detector. Otherwise it flashes during thunderstorms in the weather report.</p></details>
+    <details><summary>How do I restore Home.io Pro?</summary><p>Open any Pro feature and tap Restore Purchase.</p></details>
+  </div>
 
-  <h2>Common questions</h2>
-  <p><strong>How do I scan my house with LiDAR?</strong> See the <a href="scan.html">step-by-step scanning guide</a>.</p>
-  <p><strong>My accessories aren't in the right rooms.</strong> Rooms in Apple Home or Home Assistant are matched to
-  your plan by name. Tap the orange note in the sidebar, or open an accessory and pick its room under Room on Plan.</p>
-  <p><strong>How do I connect Home Assistant?</strong> Tap your plan's name at the top of the sidebar, choose Connect
-  Home Assistant, and paste a long-lived access token (Home Assistant &rarr; your profile &rarr; Security).</p>
-  <p><strong>Can I control Home Assistant away from home?</strong> Yes. Leave an iPad at home with Home.io open and
-  turn on Use This iPad as the Home Hub. Your iPhone then works through your own iCloud, with no network setup.</p>
-  <p><strong>How do I make a dashboard?</strong> Choose Tiles at the top (next to 3D and Plan) and tap Make One for Me,
-  or Start Empty and add your own tiles. Edit lets you add, remove, resize and drag tiles.</p>
-  <p><strong>How do I use an iPad on the wall?</strong> In Settings, turn on Wall Mount Mode and choose when the idle
-  screen comes on and what it shows (the house, one of your saved views, or a dashboard).</p>
-  <p><strong>Why is the history empty for an Apple Home sensor?</strong> Apple Home keeps no history, so Home.io keeps
-  the readings itself while it's open. An iPad left on as a home hub collects the most. Home Assistant sensors show
-  Home Assistant's own history.</p>
-  <p><strong>Can lightning on the model follow real strikes?</strong> Yes, if Home Assistant has a lightning sensor: the
-  free Blitzortung integration, or a weather station with a lightning detector. Otherwise it flashes during
-  thunderstorms reported by Apple Weather.</p>
-  <p><strong>Restoring Home.io Pro.</strong> Open any Pro feature and tap Restore Purchase.</p>
-
-  <p><a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Use</a></p>
-  <footer>&copy; 2026 Steven Koch</footer>
+  <footer>
+    <a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Use</a> &middot; <a href="scan.html">Scanning guide</a> &middot; <a href="mailto:jibjabsmash@gmail.com">Contact</a>
+    <br>&copy; 2026 Steven Koch. Apple, iPhone, iPad, Mac and Apple TV are trademarks of Apple Inc.
+  </footer>
 </main>
 </body>
 </html>

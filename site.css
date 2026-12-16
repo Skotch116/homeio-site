@@ -1,0 +1,103 @@
+/* Home.io site: the app's look (night navy, deep amber, glass cards, lamplight for what's on). Shared by every page. */
+:root {
+  color-scheme: dark;
+  --bg: #0c111d; --bg2: #121a2b; --ink: #f2f4f8; --dim: #a7b1c4; --faint: #6f7b92;
+  --amber: #f5a623; --amber-deep: #d98a0b; --lamp: #ffcf70; --green: #4cd38a;
+  --glass: rgba(255,255,255,.055); --glass-hi: rgba(255,255,255,.09); --line: rgba(255,255,255,.10);
+  --r: 26px; --r-sm: 18px;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; color: var(--ink);
+  background: radial-gradient(1200px 600px at 75% -10%, rgba(245,166,35,.10), transparent 60%), linear-gradient(180deg, var(--bg2), var(--bg) 40%);
+  background-attachment: fixed;
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Helvetica, Arial, sans-serif;
+}
+main { max-width: 44rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+main.wide { max-width: 68rem; }
+h1, h2, h3 { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Helvetica, Arial, sans-serif; letter-spacing: -.02em; line-height: 1.15; }
+h1 { font-size: 2.2rem; margin: 0 0 .35rem; }
+h2 { font-size: 1.45rem; margin: 2.6rem 0 .7rem; }
+h3 { font-size: 1.08rem; margin: 0 0 .3rem; }
+p { margin: .6rem 0; }
+a { color: var(--amber); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: var(--lamp); }
+strong { color: #fff; }
+.tag { color: var(--dim); margin: 0 0 1.5rem; }
+.new { color: var(--faint); font-size: .9rem; }
+ul, ol { padding-left: 1.25rem; } li { margin: .4rem 0; }
+li::marker { color: var(--amber); }
+
+/* glass */
+.card {
+  background: var(--glass); border: 1px solid var(--line); border-radius: var(--r);
+  padding: 1.1rem 1.35rem; -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px);
+  box-shadow: 0 1px 0 rgba(255,255,255,.06) inset, 0 18px 40px -24px rgba(0,0,0,.6);
+}
+pre {
+  background: rgba(0,0,0,.28); border: 1px solid var(--line); border-radius: var(--r-sm); padding: 1rem 1.25rem;
+  white-space: pre-wrap; font: 14px/1.55 ui-monospace, Menlo, monospace; color: var(--dim);
+}
+button, .button {
+  display: inline-block; font: inherit; font-size: .95rem; font-weight: 600; padding: .55rem 1.1rem; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--glass-hi); color: var(--ink); cursor: pointer; text-decoration: none;
+}
+.button.lit, button.lit {
+  background: linear-gradient(180deg, var(--lamp), var(--amber) 55%, var(--amber-deep)); color: #2a1a00; border-color: transparent;
+  box-shadow: 0 0 24px -4px rgba(245,166,35,.55);
+}
+.button.lit:hover { color: #2a1a00; filter: brightness(1.05); }
+footer { margin-top: 3.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); color: var(--faint); font-size: .92rem; }
+footer a { color: var(--dim); }
+nav.top { display: flex; align-items: center; gap: .75rem; max-width: 68rem; margin: 0 auto; padding: 1rem 1.25rem 0; font-size: .95rem; }
+nav.top .brand { display: flex; align-items: center; gap: .55rem; color: var(--ink); font-weight: 700; text-decoration: none; letter-spacing: -.01em; }
+nav.top .brand img { width: 30px; height: 30px; border-radius: 8px; }
+nav.top .links { margin-left: auto; display: flex; gap: 1.1rem; }
+nav.top .links a { color: var(--dim); text-decoration: none; }
+nav.top .links a:hover { color: var(--ink); }
+
+/* home page */
+.hero { position: relative; border-radius: var(--r); overflow: hidden; border: 1px solid var(--line); margin-top: 1.25rem; }
+.hero img { display: block; width: 100%; height: auto; }
+.lead { font-size: 1.15rem; color: var(--dim); max-width: 40rem; }
+.lead strong { color: var(--ink); }
+.cta { display: flex; flex-wrap: wrap; gap: .7rem; margin: 1.2rem 0 .4rem; align-items: center; }
+.cta .small { color: var(--faint); font-size: .9rem; }
+.grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr)); }
+.grid .card p { margin: .2rem 0 0; color: var(--dim); font-size: .97rem; }
+.pro { display: inline-block; font-size: .7rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #2a1a00;
+       background: var(--amber); border-radius: 999px; padding: .1rem .5rem; margin-left: .35rem; vertical-align: 2px; }
+.feature { display: grid; gap: 1.5rem; align-items: center; grid-template-columns: 1fr; margin: 2rem 0; }
+.feature img { width: 100%; border-radius: var(--r); border: 1px solid var(--line); display: block; }
+.feature .shot { max-width: 18rem; margin: 0 auto; }
+@media (min-width: 52rem) {
+  .feature { grid-template-columns: 1.1fr .9fr; }
+  .feature.flip { grid-template-columns: .9fr 1.1fr; }
+  .feature.flip .shot { order: -1; }
+  h1 { font-size: 2.8rem; }
+}
+.feature ul { padding-left: 1.1rem; }
+.feature li { color: var(--dim); }
+.feature li strong { color: var(--ink); }
+.brands { display: flex; flex-wrap: wrap; gap: .5rem; margin: .8rem 0; padding: 0; list-style: none; }
+.brands li { margin: 0; padding: .35rem .85rem; border-radius: 999px; background: var(--glass-hi); border: 1px solid var(--line); font-size: .92rem; color: var(--ink); }
+.brands li.on { background: linear-gradient(180deg, rgba(255,207,112,.22), rgba(245,166,35,.14)); border-color: rgba(245,166,35,.45); }
+table.plans { width: 100%; border-collapse: collapse; font-size: .95rem; }
+table.plans th, table.plans td { text-align: left; padding: .6rem .5rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+table.plans th { color: var(--dim); font-weight: 600; }
+table.plans td:first-child { color: var(--ink); }
+table.plans td.yes { color: var(--green); white-space: nowrap; }
+table.plans td.amber { color: var(--amber); }
+details { border-bottom: 1px solid var(--line); padding: .7rem 0; }
+details summary { cursor: pointer; font-weight: 600; list-style: none; }
+details summary::-webkit-details-marker { display: none; }
+details summary::before { content: "+"; display: inline-block; width: 1.2rem; color: var(--amber); font-weight: 700; }
+details[open] summary::before { content: "–"; }
+details p, details ol { color: var(--dim); margin-left: 1.2rem; }
+/* (on a phone the header picture's own text is too small to read and the heading says it: show the house part) */
+@media (max-width: 40rem) {
+  .hero img.top { aspect-ratio: 4 / 3; object-fit: cover; object-position: 88% 40%; }
+  .feature .shot { max-width: 16rem; }
+  table.plans { font-size: .86rem; } table.plans th, table.plans td { padding: .5rem .3rem; }
+}
