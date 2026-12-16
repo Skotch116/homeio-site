@@ -12,37 +12,90 @@
 <link rel="icon" href="img/icon.png">
 <link rel="apple-touch-icon" href="img/icon.png">
 <link rel="stylesheet" href="site.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 <nav class="top">
   <a class="brand" href="./"><img src="img/icon.png" alt=""> Home.io</a>
-  <div class="links"><a href="#features">Features</a><a href="#pro">Pro</a><a href="#help">Help</a></div>
+  <div class="links"><a href="#features">Features</a><a href="#watch">Watch</a><a href="#pro">Pro</a><a href="#help">Help</a><a class="get" href="https://apps.apple.com/app/id6823824273">Get the App</a></div>
 </nav>
 <main class="wide">
 
-  <div class="hero"><img class="top" src="img/hero.jpg" width="1600" height="900" alt="A house in 3D at night with its lights, kitchen and sensors shown in the rooms where they are"></div>
+  <section class="intro">
+    <span class="eyebrow reveal">For iPhone, iPad, Mac, Apple TV and Apple Watch</span>
+    <h1 class="reveal" style="--d:1">Your smart home, on a <span class="grad">3D model of your house.</span></h1>
+    <p class="lead reveal" style="--d:2">See at a glance which lights are on, which doors are open and how warm every room is, then <strong>tap the thing
+    itself</strong> to control it. Home.io works with <strong>Apple Home</strong>, <strong>Home Assistant</strong> and many brands
+    directly, all on one house, without duplicates.</p>
+    <div class="cta reveal" style="--d:3">
+      <a class="button lit big" href="https://apps.apple.com/app/id6823824273">Get it on the App Store</a>
+      <a class="button big" href="#watch">Watch it work</a>
+    </div>
+    <p class="small reveal" style="--d:3">Free to download &middot; Pro is a one-time $12.99</p>
+  </section>
 
-  <h1 style="margin-top:1.6rem">Your smart home, on a 3D model of your house.</h1>
-  <p class="lead">See at a glance which lights are on, which doors are open and how warm every room is, then <strong>tap the thing
-  itself</strong> to control it. Home.io works with <strong>Apple Home</strong>, <strong>Home Assistant</strong> and many brands
-  directly, all on one house, without duplicates.</p>
-  <div class="cta">
-    <a class="button lit" href="https://apps.apple.com/app/id6823824273">Get it on the App Store</a>
-    <span class="small">Free to download &middot; iPhone, iPad, Mac, Apple Watch and Apple TV &middot; Pro is a one-time $12.99</span>
+  <div class="stage reveal" style="--d:2">
+    <div class="win"><div class="bar"><i></i><i></i><i></i></div>
+      <video class="auto" src="video/mac.mp4" poster="video/mac.jpg" muted loop playsinline preload="none" width="1280" height="720"
+        aria-label="Home.io on a Mac: the idle screen, then the house in 3D with lights, colors, room temperatures and cameras"></video></div>
+    <div class="chip c1"><b></b>Kitchen <span>2 lights on</span></div>
+    <div class="chip c2"><b class="g"></b>Front Door <span>Locked</span></div>
+    <div class="chip c3"><b class="b"></b>Family Room <span>71&deg;</span></div>
   </div>
 
-  <h2 id="features">At a glance</h2>
-  <div class="grid">
-    <div class="card"><h3>Live 3D house</h3><p>Every light, lock, door, sensor, camera and thermostat where it really is. Lights glow in their rooms.</p></div>
-    <div class="card"><h3>3D, Plan and Tiles</h3><p>Turn the house, read a clean 2D plan, or use dashboards you arrange yourself. Or 3D and Tiles side by side.</p></div>
-    <div class="card"><h3>Your own house</h3><p>Start from your address, draw it, scan it with LiDAR, use a photo of your plans, or have it built for you.</p></div>
-    <div class="card"><h3>Works with what you have</h3><p>Apple Home and Home Assistant, plus Hue, Homey, Hubitat, Shelly, UniFi, Kasa, WiZ, WLED and Tasmota.</p></div>
-    <div class="card"><h3>Real weather and sky</h3><p>The sun where it really is, rain, snow on the roof, storms, lightning and severe weather alerts.</p></div>
-    <div class="card"><h3>From anywhere</h3><p>Leave an iPad, Mac or Apple TV at home as your hub and use your iPhone anywhere, through your own iCloud.</p></div>
+  <div class="stats">
+    <div class="reveal"><b>12</b><span>smart home systems</span></div>
+    <div class="reveal" style="--d:1"><b>5</b><span>Apple devices</span></div>
+    <div class="reveal" style="--d:2"><b>7</b><span>languages</span></div>
+    <div class="reveal" style="--d:3"><b>$12.99</b><span>once for Pro</span></div>
   </div>
+
+  <div class="marquee" aria-label="Works with">
+    <div class="track"><ul class="brands"><li class="on">Apple Home</li><li class="on">Home Assistant</li><li>Matter (through Apple Home)</li><li>Philips Hue</li><li>Homey Pro</li><li>Hubitat</li><li>Shelly</li><li>UniFi Protect and Access</li><li>TP-Link Kasa</li><li>WiZ</li><li>WLED</li><li>Tasmota</li></ul><ul class="brands" aria-hidden="true"><li class="on">Apple Home</li><li class="on">Home Assistant</li><li>Matter (through Apple Home)</li><li>Philips Hue</li><li>Homey Pro</li><li>Hubitat</li><li>Shelly</li><li>UniFi Protect and Access</li><li>TP-Link Kasa</li><li>WiZ</li><li>WLED</li><li>Tasmota</li></ul></div>
+  </div>
+
+  <section class="block" id="features">
+    <div class="head reveal"><span class="eyebrow">At a glance</span><h2>Everything in your home, <span class="grad">where it really is.</span></h2></div>
+    <div class="grid">
+      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z M4 7.5l8 4.5 8-4.5 M12 12v9"/></svg></div><h3>Live 3D house</h3><p>Every light, lock, door, sensor, camera and thermostat where it really is. Lights glow in their rooms.</p></div>
+      <div class="card reveal" style="--d:1"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h7v7H4z M13 4h7v7h-7z M4 13h7v7H4z M13 13h7v7h-7z"/></svg></div><h3>3D, Plan and Tiles</h3><p>Turn the house, read a clean 2D plan, or use dashboards you arrange yourself. Or 3D and Tiles side by side.</p></div>
+      <div class="card reveal" style="--d:2"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7 M5 9.5V20h14V9.5 M10 20v-6h4v6"/></svg></div><h3>Your own house</h3><p>Start from your address, draw it, scan it with LiDAR, use a photo of your plans, or have it built for you.</p></div>
+      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3v4 M15 3v4 M6 7h12v3a6 6 0 0 1-12 0z M12 16v5"/></svg></div><h3>Works with what you have</h3><p>Apple Home and Home Assistant, plus Hue, Homey, Hubitat, Shelly, UniFi, Kasa, WiZ, WLED and Tasmota.</p></div>
+      <div class="card reveal" style="--d:1"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8a4 4 0 1 0 0-8z M12 2v2 M12 20v2 M4.9 4.9l1.4 1.4 M17.7 17.7l1.4 1.4 M2 12h2 M20 12h2 M4.9 19.1l1.4-1.4 M17.7 6.3l1.4-1.4"/></svg></div><h3>Real weather and sky</h3><p>The sun where it really is, rain, snow on the roof, storms, lightning and severe weather alerts.</p></div>
+      <div class="card reveal" style="--d:2"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18z M3 12h18 M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9s1.3-6.4 3.8-9z"/></svg></div><h3>From anywhere</h3><p>Leave an iPad, Mac or Apple TV at home as your hub and use your iPhone anywhere, through your own iCloud.</p></div>
+    </div>
+  </section>
+
+  <section class="block" id="watch">
+    <div class="head reveal"><span class="eyebrow">Watch</span><h2>See it move.</h2><p>The same house on every screen you own.</p></div>
+    <div class="seg reveal" role="tablist" aria-label="Choose a device">
+      <button role="tab" aria-selected="true" data-pane="iphone">iPhone</button>
+      <button role="tab" aria-selected="false" data-pane="ipad">iPad</button>
+      <button role="tab" aria-selected="false" data-pane="mac">Mac</button>
+    </div>
+    <div class="screens reveal">
+      <div class="pane on" data-name="iphone">
+        <div class="device phone"><video class="auto" src="video/iphone.mp4" poster="video/iphone.jpg" muted loop playsinline preload="none" width="480" height="1040"
+          aria-label="Home.io on an iPhone: the house in 3D, a light's color, room temperatures, a doorbell and cameras"></video></div>
+        <p>Your whole home in your pocket, with widgets, Siri and Live Activities.</p>
+      </div>
+      <div class="pane" data-name="ipad">
+        <div class="device tablet"><video class="auto" src="video/ipad.mp4" poster="video/ipad.jpg" muted loop playsinline preload="none" width="720" height="960"
+          aria-label="Home.io on an iPad: the wall idle screen, then the house in 3D with lights, colors, temperatures and cameras"></video></div>
+        <p>Made for an iPad on the wall: the time, the weather and your house, waking when someone walks up.</p>
+      </div>
+      <div class="pane" data-name="mac">
+        <div class="win"><div class="bar"><i></i><i></i><i></i></div>
+          <video class="auto" src="video/mac.mp4" poster="video/mac.jpg" muted loop playsinline preload="none" width="1280" height="720"
+            aria-label="Home.io on a Mac: the house in 3D"></video></div>
+        <p>A big window on your Mac, with menus and keyboard shortcuts. It can be your home hub too.</p>
+      </div>
+    </div>
+  </section>
 
   <section class="feature">
-    <div>
+    <div class="reveal">
+      <span class="eyebrow">The house</span>
       <h2>Your whole home, live in 3D</h2>
       <ul>
         <li><strong>Walls cut away</strong> so you can see into every room. Switch floors, turn the house, pan and zoom, and save your favorite views.</li>
@@ -52,11 +105,12 @@
         <li><strong>AR House on a Table</strong>: put your house on the kitchen table through your iPhone or iPad camera.</li>
       </ul>
     </div>
-    <div class="shot"><img src="img/first-floor.jpg" width="720" height="960" alt="The first floor of a house in 3D with room names and live accessory labels"></div>
+    <div class="shot reveal" style="--d:1"><div class="device tablet"><img src="img/first-floor.jpg" width="720" height="960" loading="lazy" alt="The first floor of a house in 3D with room names and live accessory labels"></div></div>
   </section>
 
   <section class="feature flip">
-    <div>
+    <div class="reveal">
+      <span class="eyebrow">Your house</span>
       <h2>Bring in your own house</h2>
       <ul>
         <li><strong>Start from My Address</strong>: Home.io finds your house's outline from aerial maps and gives you a first floor plan to adjust.</li>
@@ -68,26 +122,26 @@
         <li><strong>Make it yours</strong><span class="pro">Pro</span>: paint any surface, add trees, shrubs and furniture, draw paths, patios and lawn in the yard, and make doors move with their sensors.</li>
       </ul>
     </div>
-    <div class="shot"><img src="img/plan.jpg" width="600" height="1035" alt="A 2D floor plan of a house with rooms and accessories"></div>
+    <div class="shot reveal" style="--d:1"><div class="device phone"><img src="img/plan.jpg" width="600" height="1035" loading="lazy" alt="A 2D floor plan of a house with rooms and accessories"></div></div>
   </section>
 
-  <h2>Works with what you already have</h2>
-  <p class="tag" style="margin-bottom:.4rem">Use them side by side. An accessory that shows up in two places appears once.</p>
-  <ul class="brands">
-    <li class="on">Apple Home</li><li class="on">Home Assistant</li><li>Matter (through Apple Home)</li><li>Philips Hue</li>
-    <li>Homey Pro</li><li>Hubitat</li><li>Shelly</li><li>UniFi Protect and Access</li><li>TP-Link Kasa</li><li>WiZ</li><li>WLED</li><li>Tasmota</li>
-  </ul>
-  <div class="grid">
-    <div class="card"><h3>Lights and switches</h3><p>On, off, brightness, color and color temperature, with a whole-group switch for groups.</p></div>
-    <div class="card"><h3>Locks and garage doors</h3><p>See them open or closed on the house. Unlocking and opening can ask for a PIN.</p></div>
-    <div class="card"><h3>Cameras<span class="pro">Pro</span></h3><p>Live views float over each camera on the model; open one full size. Home Assistant cameras, including Ring and Nest, play live.</p></div>
-    <div class="card"><h3>Climate</h3><p>Thermostats, fans and every room's temperature, with a heat map of the whole house.</p></div>
-    <div class="card"><h3>Security</h3><p>Security systems in Apple Home, like abode, show armed or not on the house; arm with a tap, disarm with your PIN.</p></div>
-    <div class="card"><h3>Speakers and vacuums</h3><p>Now Playing and AirPlay speakers where they sit, and a robot vacuum's position and path on the floor plan.</p></div>
-  </div>
+  <section class="block">
+    <div class="head reveal"><span class="eyebrow">Connections</span><h2>Works with what you already have</h2><p>Use them side by side. An accessory that shows up in two places appears once.</p></div>
+    <div class="grid">
+      <div class="card reveal"><h3>Lights and switches</h3><p>On, off, brightness, color and color temperature, with a whole-group switch for groups.</p></div>
+      <div class="card reveal" style="--d:1"><h3>Locks and garage doors</h3><p>See them open or closed on the house. Unlocking and opening can ask for a PIN.</p></div>
+      <div class="card reveal" style="--d:2"><h3>Cameras<span class="pro">Pro</span></h3><p>Live views float over each camera on the model; open one full size. Home Assistant cameras, including Ring and Nest, play live.</p></div>
+      <div class="card reveal"><h3>Climate</h3><p>Thermostats, fans and every room's temperature, with a heat map of the whole house.</p></div>
+      <div class="card reveal" style="--d:1"><h3>Security</h3><p>Security systems in Apple Home, like abode, show armed or not on the house; arm with a tap, disarm with your PIN.</p></div>
+      <div class="card reveal" style="--d:2"><h3>Speakers and vacuums</h3><p>Now Playing and AirPlay speakers where they sit, and a robot vacuum's position and path on the floor plan.</p></div>
+    </div>
+  </section>
 
-  <section class="feature">
-    <div>
+  <section class="cinema reveal">
+    <video class="auto" src="video/snow.mp4" poster="video/snow.jpg" muted loop playsinline preload="none" width="1280" height="720"
+      aria-label="A snowstorm on the house in 3D: snow falls and builds up on the roof"></video>
+    <div class="words">
+      <span class="eyebrow">Weather</span>
       <h2>Weather outside your walls</h2>
       <ul>
         <li><strong>A real sky</strong>, with the sun where it actually is for your address, from sunrise to night.</li>
@@ -95,11 +149,11 @@
         <li><strong>Severe weather alerts</strong> on the house and the idle screen. In the US they come from the National Weather Service.</li>
       </ul>
     </div>
-    <div class="shot"><img src="img/snow.jpg" width="720" height="960" alt="A house in 3D in falling snow, with a deer in the yard"></div>
   </section>
 
-  <section class="feature flip">
-    <div>
+  <section class="feature">
+    <div class="reveal">
+      <span class="eyebrow">Automations</span>
       <h2>Automations that make sense</h2>
       <ul>
         <li><strong>Schedules</strong> at a time, at sunrise or sunset, or when a door opens, saved in Apple Home or Home Assistant.</li>
@@ -109,49 +163,66 @@
         <li>See what each automation does, drawn on the house from the sensor to the light.</li>
       </ul>
     </div>
-    <div class="shot"><img src="img/automations.jpg" width="600" height="1035" alt="A notification on the house: back door opens at night turns the kitchen lights on"></div>
+    <div class="shot reveal" style="--d:1"><div class="device phone"><img src="img/automations.jpg" width="600" height="1035" loading="lazy" alt="A notification on the house: back door opens at night turns the kitchen lights on"></div></div>
   </section>
 
-  <h2>Know your home</h2>
-  <div class="grid">
-    <div class="card"><h3>Energy</h3><p>Electricity use and cost, and an energy bill estimate from your own rates.</p></div>
-    <div class="card"><h3>History<span class="pro">Pro</span></h3><p>Temperature, humidity and battery charts. Replay the last day on the model.</p></div>
-    <div class="card"><h3>Device Health</h3><p>Low batteries, accessories that stopped answering, and a banner when a hub or bridge goes quiet.</p></div>
-    <div class="card"><h3>Backups</h3><p>Your plans, settings and Apple Home setup (rooms, names, scenes, automations), every week to iCloud Drive.</p></div>
-  </div>
+  <section class="block">
+    <div class="head reveal"><span class="eyebrow">Insight</span><h2>Know your home</h2></div>
+    <div class="grid">
+      <div class="card reveal"><h3>Energy</h3><p>Electricity use and cost, and an energy bill estimate from your own rates.</p></div>
+      <div class="card reveal" style="--d:1"><h3>History<span class="pro">Pro</span></h3><p>Temperature, humidity and battery charts. Replay the last day on the model.</p></div>
+      <div class="card reveal" style="--d:2"><h3>Device Health</h3><p>Low batteries, accessories that stopped answering, and a banner when a hub or bridge goes quiet.</p></div>
+      <div class="card reveal" style="--d:3"><h3>Backups</h3><p>Your plans, settings and Apple Home setup (rooms, names, scenes, automations), every week to iCloud Drive.</p></div>
+    </div>
+  </section>
 
-  <h2>On every screen in your home</h2>
-  <div class="grid">
-    <div class="card"><h3>A wall iPad</h3><p>Wall Mount Mode: an idle screen with the house or a dashboard, the time, weather and what's playing. It wakes when someone walks up.</p></div>
-    <div class="card"><h3>iPhone and iPad</h3><p>The whole app, with Siri, widgets, Control Center buttons and Live Activities<span class="pro">Pro</span>.</p></div>
-    <div class="card"><h3>Mac</h3><p>The same house in a big window, with menus and keyboard shortcuts. It can be your home hub too.</p></div>
-    <div class="card"><h3>Apple TV<span class="pro">Pro</span></h3><p>Your house on the TV: one click into a room, the remote to move around it.</p></div>
-    <div class="card"><h3>Apple Watch<span class="pro">Pro</span></h3><p>Your home on your wrist.</p></div>
-    <div class="card"><h3>Any browser at home<span class="pro">Pro</span></h3><p>Floor Plan on the Web: your hub serves the house in 3D to any browser on your network, and to a Home Assistant dashboard card.</p></div>
-  </div>
-  <p class="tag" style="margin-top:1rem">Home.io speaks English, German, French, Dutch, Spanish, Italian and Swedish. Your plans and settings sync through iCloud.</p>
+  <section class="block">
+    <div class="head reveal"><span class="eyebrow">Everywhere</span><h2>On every screen in your home</h2></div>
+    <div class="grid">
+      <div class="card reveal"><h3>A wall iPad</h3><p>Wall Mount Mode: an idle screen with the house or a dashboard, the time, weather and what's playing. It wakes when someone walks up.</p></div>
+      <div class="card reveal" style="--d:1"><h3>iPhone and iPad</h3><p>The whole app, with Siri, widgets, Control Center buttons and Live Activities<span class="pro">Pro</span>.</p></div>
+      <div class="card reveal" style="--d:2"><h3>Mac</h3><p>The same house in a big window, with menus and keyboard shortcuts. It can be your home hub too.</p></div>
+      <div class="card reveal"><h3>Apple TV<span class="pro">Pro</span></h3><p>Your house on the TV: one click into a room, the remote to move around it.</p></div>
+      <div class="card reveal" style="--d:1"><h3>Apple Watch<span class="pro">Pro</span></h3><p>Your home on your wrist.</p></div>
+      <div class="card reveal" style="--d:2"><h3>Any browser at home<span class="pro">Pro</span></h3><p>Floor Plan on the Web: your hub serves the house in 3D to any browser on your network, and to a Home Assistant dashboard card.</p></div>
+    </div>
+    <p class="tag reveal" style="margin-top:1.2rem;text-align:center">Home.io speaks English, German, French, Dutch, Spanish, Italian and Swedish. Your plans and settings sync through iCloud.</p>
+  </section>
 
-  <img class="hero" src="img/mac.jpg" width="1200" height="600" alt="Home.io on a Mac: a house in 3D next to the room list" style="width:100%;height:auto;display:block;margin-top:1rem">
+  <section class="block" id="pro">
+    <div class="head reveal"><span class="eyebrow">Pricing</span><h2>Free to start. <span class="grad">Pro, once.</span></h2></div>
+    <div class="pricing">
+      <div class="price reveal">
+        <span class="eyebrow">Home.io Pro</span>
+        <div class="amount">$12.99</div>
+        <p class="once">One time. No subscription.</p>
+        <ul>
+          <li>Every floor and any number of plans</li>
+          <li>Cameras on the model, History and Replay</li>
+          <li>Apple TV, Apple Watch, widgets and Live Activities</li>
+          <li>Shared with your family through Family Sharing</li>
+        </ul>
+        <a class="button lit" href="https://apps.apple.com/app/id6823824273">Get Home.io</a>
+      </div>
+      <div class="card reveal" style="--d:1">
+        <table class="plans">
+          <tr><th></th><th>Free</th><th>Pro</th></tr>
+          <tr><td>Control and watch your home in 3D, Plan and Tiles</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+          <tr><td>Your own floor plan</td><td>One, with one floor</td><td class="amber">Every floor, any number of plans</td></tr>
+          <tr><td>Dashboards</td><td>One</td><td class="amber">More</td></tr>
+          <tr><td>Schedules</td><td class="yes">Yes</td><td class="amber">+ conditions, workflows, Describe It</td></tr>
+          <tr><td>Weather, sky and alerts</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+          <tr><td>Model editor, yard and your own 3D models</td><td></td><td class="amber">Yes</td></tr>
+          <tr><td>Cameras on the model, History and Replay</td><td></td><td class="amber">Yes</td></tr>
+          <tr><td>Widgets, Live Activities, Apple Watch and Apple TV</td><td></td><td class="amber">Yes</td></tr>
+          <tr><td>Floor Plan on the Web and the Home Assistant card</td><td></td><td class="amber">Yes</td></tr>
+          <tr><td>Have Your House Built</td><td></td><td class="amber">$10 a house</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
 
-  <h2 id="pro">Free and Pro</h2>
-  <div class="card">
-    <table class="plans">
-      <tr><th></th><th>Free</th><th>Pro</th></tr>
-      <tr><td>Control and watch your home in 3D, Plan and Tiles</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
-      <tr><td>Your own floor plan</td><td>One, with one floor</td><td class="amber">Every floor, any number of plans</td></tr>
-      <tr><td>Dashboards</td><td>One</td><td class="amber">More</td></tr>
-      <tr><td>Schedules</td><td class="yes">Yes</td><td class="amber">+ conditions, workflows, Describe It</td></tr>
-      <tr><td>Weather, sky and alerts</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
-      <tr><td>Model editor, yard and your own 3D models</td><td></td><td class="amber">Yes</td></tr>
-      <tr><td>Cameras on the model, History and Replay</td><td></td><td class="amber">Yes</td></tr>
-      <tr><td>Widgets, Live Activities, Apple Watch and Apple TV</td><td></td><td class="amber">Yes</td></tr>
-      <tr><td>Floor Plan on the Web and the Home Assistant card</td><td></td><td class="amber">Yes</td></tr>
-      <tr><td>Have Your House Built</td><td></td><td class="amber">$10 a house</td></tr>
-    </table>
-    <p style="color:var(--dim);margin-top:.9rem"><strong>Home.io Pro is a one-time $12.99</strong>, with no subscription, and it's shared with your family through Family Sharing.</p>
-  </div>
-
-  <h2>Build your house with AI</h2>
+  <h2 style="margin-top:5rem">Build your house with AI</h2>
   <p>If you use <strong>Claude Code</strong>, the free <a href="https://github.com/Skotch116/home-io-house-builder">Home.io house builder</a>
   turns floor plans, sketches, photos or a description into a house file you open in Home.io. No Blender needed.</p>
   <details>
@@ -192,10 +263,42 @@ Before you write the script, ask me for what you need: how many floors, each roo
     <details><summary>How do I restore Home.io Pro?</summary><p>Open any Pro feature and tap Restore Purchase.</p></details>
   </div>
 
+  <section class="finale reveal">
+    <h2>See your home the way it really is.</h2>
+    <p>Free to download for iPhone, iPad, Mac, Apple TV and Apple Watch.</p>
+    <a class="button dark big" href="https://apps.apple.com/app/id6823824273">Get it on the App Store</a>
+  </section>
+
   <footer>
     <a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Use</a> &middot; <a href="scan.html">Scanning guide</a> &middot; <a href="mailto:jibjabsmash@gmail.com">Contact</a>
     <br>&copy; 2026 Steven Koch. Apple, iPhone, iPad, Mac and Apple TV are trademarks of Apple Inc.
   </footer>
 </main>
+<script>
+(() => {
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const seen = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); seen.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.reveal').forEach(el => seen.observe(el));
+  // films load and play only while on screen (and never by themselves for people who turned motion off)
+  const shown = new Set();
+  const play = v => { if (still) return; if (v.preload === 'none') v.preload = 'auto'; v.play().catch(() => {}); };
+  const films = new IntersectionObserver(es => es.forEach(e => {
+    const v = e.target; if (e.isIntersecting && v.closest('.pane:not(.on)') === null) { shown.add(v); play(v); } else { shown.delete(v); v.pause(); }
+  }), { threshold: .2 });
+  document.querySelectorAll('video.auto').forEach(v => { if (still) v.controls = true; films.observe(v); });
+  // iPhone / iPad / Mac switcher
+  const seg = document.querySelector('.seg');
+  seg.querySelectorAll('button').forEach((b, i) => b.addEventListener('click', () => {
+    seg.style.setProperty('--i', i);
+    seg.querySelectorAll('button').forEach(o => o.setAttribute('aria-selected', o === b));
+    document.querySelectorAll('.screens .pane').forEach(p => {
+      const on = p.dataset.name === b.dataset.pane; p.classList.toggle('on', on);
+      const v = p.querySelector('video'); if (on) { v.currentTime = 0; play(v); } else v.pause();
+    });
+  }));
+  const bar = () => document.body.classList.toggle('scrolled', scrollY > 8);
+  addEventListener('scroll', bar, { passive: true }); bar();
+})();
+</script>
 </body>
 </html>
