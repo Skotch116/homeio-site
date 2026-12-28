@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Home.io: Privacy Policy</title>
-<meta name="description" content="Privacy policy for Home.io: the app collects no personal data.">
+<meta name="description" content="Privacy policy for Home.io: what stays with you, and the few things that reach us if you choose to use them.">
 <link rel="icon" href="img/icon.png">
 <meta name="theme-color" content="#0a0f1a">
 <link rel="stylesheet" href="dark.css">
@@ -20,9 +20,10 @@
   <p class="tag">Home.io &middot; last updated December 2026</p>
 
   <div class="card">
-    <p style="margin:0"><strong>In short:</strong> Home.io collects no personal data unless you use Have Your House Built. Your home,
-    your floor plans and your accessories stay on your devices and in your own iCloud account. We never see them, except
-    for what you choose to send to have a model of your house built.</p>
+    <p style="margin:0"><strong>In short:</strong> Home.io collects no personal data unless you connect Ring or use Have Your House Built.
+    Your home, your floor plans and your accessories stay on your devices and in your own iCloud account. The two
+    exceptions are what Home.io's server needs to reach your Ring cameras, and what you choose to send to have a model of
+    your house built.</p>
   </div>
 
   <h2>Your home and accessories</h2>
@@ -42,6 +43,52 @@
   computer backup can include the address and the list. If you put a UniFi camera or door on your floor plan, hide it
   or change its icon, its name and room go with your plan, which syncs through your own iCloud like your other
   accessories.</p>
+
+  <h2 id="ring">Ring doorbells and cameras</h2>
+  <p>Connecting Ring is up to you, and nothing in this section happens unless you do. Ring works only with servers, not
+  directly with apps, so Home.io has a small server of its own between Ring and your devices. You choose the cameras to
+  share on Ring's own page and sign in there: Home.io never sees your Ring password.</p>
+  <p><strong>What the server gets from Ring and keeps</strong></p>
+  <ul>
+    <li>The access keys Ring issues for the cameras you shared, encrypted.</li>
+    <li>An identifier made from your Ring account's ID, to tell one account from another.</li>
+    <li>Each shared camera's ID and name, whether it's a doorbell, whether it's online, when it was shared, and its latest
+    doorbell press and latest motion (the time and the kind, such as a person or a package). Only the latest of each is
+    kept, not a history.</li>
+    <li>The IDs of the last 50 messages from Ring, so none is counted twice.</li>
+    <li>For each of your devices that uses the connection, a scrambled (hashed) copy of its key and when it was added.</li>
+  </ul>
+  <p><strong>What passes through and isn't kept</strong></p>
+  <ul>
+    <li>Still pictures, on their way from Ring to your device.</li>
+    <li>The technical details that start live video, which include network addresses. The video itself goes between Ring
+    and your device, not through our server.</li>
+    <li>Your Ring email address. The server reads it once as you connect, to show you a masked version (like
+    j***n@example.com) and give Ring that masked version, so you can check it's the right account.</li>
+  </ul>
+  <p>While you connect, your Ring account's ID and a scrambled copy of your connection code are kept for up to about 15
+  minutes. If a wrong code is typed, a scrambled copy of that device's network address is kept for about 10 minutes, to
+  stop guessing.</p>
+  <p><strong>What it's used for.</strong> Only to show your cameras, their pictures, live video, doorbell presses and
+  motion in Home.io. It isn't used for advertising, profiles or training AI, and there's no face recognition. It isn't
+  sold.</p>
+  <p><strong>Who else is involved.</strong> Ring, which handles your cameras and recordings under its own privacy notice,
+  and Cloudflare, which runs the server for us and handles this data to do so. Nobody else is given it.</p>
+  <p><strong>On your devices.</strong> Each device keeps its own key in its keychain, and a list of your cameras with
+  their latest status. The last frame of a live video may stay in memory until Home.io closes. If you use the home hub's
+  Home Alerts, a doorbell press is noted in your own iCloud like any other alert, and a camera you put on your floor plan
+  has its name and room saved with the plan. Anyone you give a connection code to can see these cameras.</p>
+  <p><strong>How long it's kept, and deleting it.</strong> The server keeps this for as long as Ring is connected. To
+  delete it, do either of these:</p>
+  <ul>
+    <li>In Home.io, open Settings, then Ring, and tap Disconnect on each device that uses it. When the last one
+    disconnects, the server deletes everything it keeps about your account.</li>
+    <li>In the Ring app, remove Home.io. This ends the sharing at Ring as well, and the server deletes the same data when
+    Ring tells it.</li>
+  </ul>
+  <p>Deleting the Home.io app without doing one of these leaves the connection in place. Cloudflare can restore deleted
+  data for up to 30 days, after which it's gone for good. You can also ask us to delete it by writing to
+  <a href="mailto:jibjabsmash@gmail.com">jibjabsmash@gmail.com</a>.</p>
 
   <h2>Homey</h2>
   <p>If you connect a Homey Pro, Home.io talks to it directly at the address you enter, on your home network. It reads
@@ -154,10 +201,11 @@
   <h2>No ads, no tracking</h2>
   <p>Home.io has no advertising, no analytics, no tracking and no third-party code that collects data. The one exception is Google's
   text reader on Android, described above. We do not sell
-  information about you, and the only information we ever have is what you send to have your house built.</p>
+  information about you, and the only information we ever have is what you send to have your house built and, if you
+  connect Ring, what's listed under Ring doorbells and cameras.</p>
 
   <h2>Children</h2>
-  <p>Home.io is not directed at children and collects no personal information from anyone.</p>
+  <p>Home.io is not directed at children, and we don't knowingly collect personal information from them.</p>
 
   <h2>Changes to this policy</h2>
   <p>If Home.io ever changes so that it collects data, this page will say so first, and the App Store privacy
