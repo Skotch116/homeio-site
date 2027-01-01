@@ -17,7 +17,7 @@
 </nav>
 <main class="page">
   <h1>Privacy Policy</h1>
-  <p class="tag">Home.io &middot; last updated December 2026</p>
+  <p class="tag">Home.io &middot; last updated January 2027</p>
 
   <div class="card">
     <p style="margin:0"><strong>In short:</strong> Home.io collects no personal data unless you connect Ring or use Have Your House Built.
@@ -56,7 +56,10 @@
     doorbell press and latest motion (the time and the kind, such as a person or a package). Only the latest of each is
     kept, not a history.</li>
     <li>The IDs of the last 50 messages from Ring, so none is counted twice.</li>
-    <li>For each of your devices that uses the connection, a scrambled (hashed) copy of its key and when it was added.</li>
+    <li>For each of your devices that uses the connection, a scrambled (hashed) copy of its key, what
+    kind of device it is (such as iPhone), when it was added and the last day it was used.</li>
+    <li>While you watch live video, the address Ring gives for ending it. It's deleted when you stop watching, and after
+    about two minutes at most.</li>
   </ul>
   <p><strong>What passes through and isn't kept</strong></p>
   <ul>
@@ -69,16 +72,27 @@
   <p>While you connect, your Ring account's ID and a scrambled copy of your connection code are kept for up to about 15
   minutes. If a wrong code is typed, a scrambled copy of that device's network address is kept for about 10 minutes, to
   stop guessing.</p>
+  <p>The server also counts how often something failed at Ring, such as ending a live video, by day and never by person.
+  The counts are kept for 90 days.</p>
   <p><strong>What it's used for.</strong> Only to show your cameras, their pictures, live video, doorbell presses and
   motion in Home.io. It isn't used for advertising, profiles or training AI, and there's no face recognition. It isn't
   sold.</p>
   <p><strong>Who else is involved.</strong> Ring, which handles your cameras and recordings under its own privacy notice,
   and Cloudflare, which runs the server for us and handles this data to do so. When you watch live video, your device also asks
-  Cloudflare for its own internet address, so the video can reach it. Nobody else is given it.</p>
+  Cloudflare for its own internet address, so the video can reach it. Home.io gives it to nobody else unless you choose to:</p>
+  <ul>
+    <li><strong>Share Home.</strong> If you share your home with other people, their Apple Accounts get your floor plans, with
+    the names and rooms of the cameras placed on them, and your Home Alerts, including doorbell presses. They don't get your
+    cameras' pictures or video, unless you also give them a connection code. You can stop sharing at any time in Settings.</li>
+    <li><strong>AI Agents.</strong> If you turn on AI Agents and connect an assistant, it can read your cameras' names, rooms and
+    whether they're online, along with your other accessories. It gets no pictures, video, doorbell presses or motion from
+    Ring. Turn AI Agents off to stop it. What the assistant does with what it reads is covered by its own privacy policy.</li>
+  </ul>
   <p><strong>On your devices.</strong> Each device keeps its own key in its keychain, and a list of your cameras with
   their latest status. The last frame of a live video may stay in memory until Home.io closes. If you use the home hub's
   Home Alerts, a doorbell press is noted in your own iCloud like any other alert, and a camera you put on your floor plan
-  has its name and room saved with the plan. Anyone you give a connection code to can see these cameras.</p>
+  has its name and room saved with the plan. Anyone you give a connection code to can see these cameras. Settings, then Ring, lists every connected
+  device, and you can remove any of them there.</p>
   <p><strong>How long it's kept, and deleting it.</strong> The server keeps this for as long as Ring is connected. To
   delete it, do any of these:</p>
   <ul>
@@ -180,7 +194,9 @@
   aren't sealed the way they are on an iPhone. The place where each photo was taken is still removed first.</p>
 
   <h2>AI</h2>
-  <p>Apart from Have Your House Built, above, Home.io does not send anything to an AI service. The "Make a 3D Model
+  <p>Apart from Have Your House Built, above, and an assistant you connect yourself with AI Agents, Home.io does not send
+  anything to an AI service. AI Agents is off until you turn it on. A connected assistant can read your rooms and your
+  accessories' names and states, and use the controls Home.io offers it. The "Make a 3D Model
   with AI" prompt is text for you to copy into an assistant of your choosing; what you share there is between you and
   that service.</p>
 
